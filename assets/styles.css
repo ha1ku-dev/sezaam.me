@@ -69,9 +69,13 @@ html {
 body {
   font-family: 'Inter', 'Noto Color Emoji', system-ui, -apple-system, sans-serif;
   background-color: var(--bg);
-  background-image: radial-gradient(circle at 50% -10%, rgba(0, 255, 194, 0.08), transparent 55%);
-  background-size: 100% 100%;
-  background-attachment: fixed;
+  background-image:
+    radial-gradient(circle at 50% -10%, rgba(0, 255, 194, 0.08), transparent 55%),
+    url('hex-pattern.svg');
+  background-size: 100% 100%, 799px 799px;
+  background-position: center top, center center;
+  background-repeat: no-repeat, repeat;
+  background-attachment: fixed, fixed;
   color: var(--text-body);
   line-height: 1.6;
   font-size: 18px;
@@ -1595,8 +1599,12 @@ footer a {
     margin-left: 0;
     padding: calc(6rem + env(safe-area-inset-top)) 1.5rem calc(2rem + env(safe-area-inset-bottom));
     background-color: var(--bg);
-    background-image: radial-gradient(circle at 50% -10%, rgba(0, 255, 194, 0.08), transparent 55%);
-    background-size: 100% 100%;
+    background-image:
+      radial-gradient(circle at 50% -10%, rgba(0, 255, 194, 0.08), transparent 55%),
+      url('hex-pattern.svg');
+    background-size: 100% 100%, 799px 799px;
+    background-position: center top, center center;
+    background-repeat: no-repeat, repeat;
     overflow-y: auto;
     overscroll-behavior: contain;
     z-index: 60;
