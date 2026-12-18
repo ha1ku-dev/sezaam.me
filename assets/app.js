@@ -88,12 +88,14 @@
     (function() {
       var toggle = document.querySelector('.nav-toggle');
       var nav = document.getElementById('site-nav');
+      var brand = document.querySelector('.site-brand');
       if (!toggle || !nav) return;
 
       function setOpen(open) {
         toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
         toggle.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
         nav.classList.toggle('is-open', open);
+        document.body.classList.toggle('nav-open', open);
       }
 
       toggle.addEventListener('click', function() {
@@ -104,6 +106,12 @@
         if (e.target.closest('a')) setOpen(false);
       });
 
+      if (brand) {
+        brand.addEventListener('click', function() {
+          setOpen(false);
+        });
+      }
+
       document.addEventListener('keydown', function(e) {
         if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
           setOpen(false);
@@ -111,14 +119,8 @@
         }
       });
 
-      document.addEventListener('click', function(e) {
-        if (toggle.getAttribute('aria-expanded') !== 'true') return;
-        if (nav.contains(e.target) || toggle.contains(e.target)) return;
-        setOpen(false);
-      });
-
       window.addEventListener('resize', function() {
-        if (window.innerWidth > 768) setOpen(false);
+        if (window.innerWidth > 768 && toggle.getAttribute('aria-expanded') === 'true') setOpen(false);
       });
     })();
 
