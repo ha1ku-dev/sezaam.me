@@ -1340,11 +1340,11 @@ fieldset.form-field legend {
 }
 
 .compat-list .compat-mark {
-  height: 2.25rem;
+  height: 1.75rem;
 }
 
 .compat-list .compat-word {
-  height: 1.6rem;
+  height: 1.2rem;
 }
 
 /* Brand-name tooltip on hover/focus */
