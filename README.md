@@ -72,6 +72,7 @@ assets/
   integrations/    # Third-party brand logos for the "Compatible avec" band
                     #   color SVGs copied from sezaam-service/sezaam-opener-front/src/assets/integrations
                     #   mono/ = white recolors used on the dark bg
+  materiel/         # Product photos for the "Matériel" section (WebP, 800×600)
 tag.md              # Physical tag design for QR stickers
 README.md           # This file
 ```
@@ -98,3 +99,22 @@ mark/wordmark is recropped to its tight bounds so they size consistently (Lodgif
 is reduced to its symbol, tile dropped; Nuki drops its floating accent mark).
 Trademarks belong to their respective owners and are used for nominative
 identification only. See the README in that source folder for per-brand attribution.
+
+### Matériel product photos
+
+Product photos in `assets/materiel/` come from the manufacturers' official product pages
+and press media. They are cropped, centred on white and converted to 800×600 WebP.
+Trademarks belong to their respective owners and are used for nominative
+identification only.
+
+| File | Product | Source |
+|---|---|---|
+| `shelly-1-gen3.webp` | Shelly 1 Gen3 | <https://www.shelly.com/products/shelly-1-gen3> |
+| `shelly-1-mini-gen3.webp` | Shelly 1 Mini Gen3 | <https://www.shelly.com/products/shelly-1-mini-gen3> |
+| `switchbot-bot-rechargeable.webp` | SwitchBot Bot Rechargeable | <https://eu.switch-bot.com/products/switchbot-bot-rechargeable> |
+| `switchbot-lock-ultra.webp` | SwitchBot Lock Ultra | <https://eu.switch-bot.com/products/switchbot-lock-ultra> |
+| `switchbot-lock-pro-matter.webp` | SwitchBot Lock Pro Matter Enabled | <https://eu.switch-bot.com/products/switchbot-lock-pro-matter-enabled> |
+| `nuki-smart-lock-pro.webp` | Nuki Smart Lock Pro (5th gen) | <https://nuki.io/fr/produits/smart-lock-pro-5eme-gen> |
+
+When replacing a photo, keep the 4:3 ratio (800×600), white background, and update
+the product link and alt text in `index.html` if the model changes.

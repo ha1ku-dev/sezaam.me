@@ -73,7 +73,7 @@
 
       <a class="btn-hero" href="#inscription" data-cta="hero">S'inscrire</a>
 
-      <p class="hero-note">Les villes retirent les boîtes à clés des rues. Préparez la vôtre dès maintenant.</p>
+      <!-- p class="hero-note">Les villes retirent les boîtes à clés des rues. Préparez la vôtre dès maintenant.</p -->
     </div>
 
     <div class="hero-media" aria-hidden="true">
@@ -346,8 +346,8 @@
       <div class="how-copy">
         <span class="how-eyebrow">Étape 1</span>
         <h3>Connectez votre matériel</h3>
-        <p class="how-text">Un petit appareil connecté (Shelly, SwitchBot ou Nuki). Branchez-le et associez-le à sezaam —
-          on vous guide pas à pas.</p>
+        <p class="how-text">Un petit appareil connecté (Shelly, SwitchBot ou Nuki). Installez-le et associez-le à
+          sezaam — on vous guide pas à pas.</p>
       </div>
     </div>
 
@@ -392,36 +392,195 @@
   </section>
 
   <!-- What you need -->
-  <section id="materiel">
-    <h2>De quoi avez-vous besoin</h2>
-    <p class="section-sub">Un petit appareil connecté plus sezaam. C'est tout.</p>
+  <section id="materiel" aria-labelledby="materiel-title">
+    <h2 id="materiel-title">Matériel</h2>
+    <p class="section-sub">Choisissez le matériel qui correspond à vos besoins.</p>
 
-    <div class="device-grid">
-      <div class="device-card">
-        <span class="device-tag">Porte d'immeuble &amp; portail</span>
-        <h3>Shelly</h3>
-        <p class="device-desc">Un module relais qui commande l'ouvre-porte de votre interphone. Le choix le plus fiable,
-          installé dans votre logement.</p>
-        <a class="device-link" href="https://www.shelly.com/fr" target="_blank" rel="noopener">Voir le matériel →</a>
+    <div class="device-group" aria-labelledby="materiel-immeuble">
+      <div class="device-group-head">
+        <h3 id="materiel-immeuble">Entrée d'immeuble, portail &amp; garage</h3>
+        <p>Interphone, portail ou porte de garage : choisissez entre la fiabilité du filaire et la simplicité du
+          sans-câblage.</p>
       </div>
-      <div class="device-card">
-        <span class="device-tag">Sans le moindre câblage</span>
-        <h3>SwitchBot Bot</h3>
-        <p class="device-desc">Un petit bouton motorisé qui appuie physiquement sur la touche d'ouverture de votre
-          interphone. Parfait pour commencer.</p>
-        <a class="device-link" href="https://www.switch-bot.com/" target="_blank" rel="noopener">Voir le matériel →</a>
-      </div>
-      <div class="device-card">
-        <span class="device-tag">Porte de l'appartement</span>
-        <h3>Nuki</h3>
-        <p class="device-desc">Une serrure connectée qui verrouille et déverrouille la porte de l'appartement à distance,
-          avec des codes invités.</p>
-        <a class="device-link" href="https://nuki.io/fr/" target="_blank" rel="noopener">Voir le matériel →</a>
+
+      <div class="device-grid">
+        <article class="device-card">
+          <div class="device-media">
+            <span class="device-badge">Notre choix</span>
+            <img src="assets/materiel/shelly-1-gen3.webp" alt="Module relais connecté Shelly 1 Gen3" width="800"
+              height="600" loading="lazy" decoding="async">
+          </div>
+          <div class="device-body">
+            <p class="device-meta">Shelly · Filaire</p>
+            <h4 class="device-name">Shelly 1 Gen3</h4>
+            <p class="device-desc">Le choix le plus économique et le plus fiable pour piloter votre interphone, votre
+              portail ou votre porte de garage.</p>
+            <p class="device-facts-label">À savoir</p>
+            <ul class="device-facts">
+              <li>Câblage nécessaire</li>
+              <li>S'alimente en 12 V ou en 220–240 V</li>
+              <li>Fonctionne sans pile</li>
+            </ul>
+            <a class="device-link" href="https://www.shelly.com/products/shelly-1-gen3" target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Voir le Shelly 1 Gen3 sur le site de Shelly (nouvel onglet)">Voir le produit <span
+                aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="device-card">
+          <div class="device-media">
+            <img src="assets/materiel/shelly-1-mini-gen3.webp" alt="Module relais connecté Shelly 1 Mini Gen3"
+              width="800" height="600" loading="lazy" decoding="async">
+          </div>
+          <div class="device-body">
+            <p class="device-meta">Shelly · Filaire · Compact</p>
+            <h4 class="device-name">Shelly 1 Mini Gen3</h4>
+            <p class="device-desc">Le même principe que le Shelly 1, dans un boîtier plus petit lorsque la place manque
+              dans l'installation.</p>
+            <p class="device-facts-label">À savoir</p>
+            <ul class="device-facts">
+              <li class="device-fact--important">Fonctionne uniquement en 220–240 V</li>
+              <li class="device-fact--important">Installation par un électricien recommandée</li>
+              <li>Format ultra-compact</li>
+            </ul>
+            <a class="device-link" href="https://www.shelly.com/products/shelly-1-mini-gen3" target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Voir le Shelly 1 Mini Gen3 sur le site de Shelly (nouvel onglet)">Voir le produit <span
+                aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="device-card">
+          <div class="device-media">
+            <img src="assets/materiel/switchbot-bot-rechargeable.webp"
+              alt="SwitchBot Bot Rechargeable, petit boîtier blanc avec un bras motorisé" width="800" height="600"
+              loading="lazy" decoding="async">
+          </div>
+          <div class="device-body">
+            <p class="device-meta">SwitchBot · Sans câblage</p>
+            <h4 class="device-name">SwitchBot Bot Rechargeable</h4>
+            <p class="device-desc">La solution sans câblage : il appuie sur le bouton existant et s'installe vous-même
+              en quelques minutes.</p>
+            <p class="device-facts-label">À savoir</p>
+            <ul class="device-facts">
+              <li class="device-fact--important">Hub SwitchBot requis pour l'ouverture à distance (vendu séparément)
+              </li>
+              <li>Batterie rechargeable intégrée : aucune pile à remplacer (recharge USB-C)</li>
+              <li>Plus cher qu'un Shelly</li>
+            </ul>
+            <a class="device-link" href="https://eu.switch-bot.com/products/switchbot-bot-rechargeable" target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Voir le SwitchBot Bot Rechargeable sur le site de SwitchBot (nouvel onglet)">Voir le produit
+              <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
       </div>
     </div>
 
-    <p class="guides-note">Pas sûr de ce qu'il vous faut ? On vous conseille le bon matériel lors de l'inscription. Des
-      guides d'installation détaillés arrivent bientôt sur notre blog.</p>
+    <div class="device-group" aria-labelledby="materiel-appartement">
+      <div class="device-group-head">
+        <h3 id="materiel-appartement">Porte de l'appartement</h3>
+        <p>Serrures connectées SwitchBot et Nuki : à choisir selon que vous utilisez déjà un Hub SwitchBot ou non.</p>
+      </div>
+
+      <div class="device-grid">
+        <article class="device-card">
+          <div class="device-media">
+            <img src="assets/materiel/switchbot-lock-ultra.webp"
+              alt="Serrure connectée SwitchBot Lock Ultra noire avec ses accessoires" width="800" height="600"
+              loading="lazy" decoding="async">
+          </div>
+          <div class="device-body">
+            <p class="device-meta">SwitchBot · Idéal avec un Hub</p>
+            <h4 class="device-name">SwitchBot Lock Ultra</h4>
+            <p class="device-desc">Le modèle le plus complet de SwitchBot : moteur rapide et silencieux, batterie
+              rechargeable avec pile de secours.</p>
+            <p class="device-facts-label">À savoir</p>
+            <ul class="device-facts">
+              <li class="device-fact--important">Hub SwitchBot requis pour l'ouverture à distance (vendu séparément)
+              </li>
+              <li>S'installe sans changer votre serrure</li>
+              <li>Batterie de secours intégrée</li>
+            </ul>
+            <a class="device-link" href="https://eu.switch-bot.com/products/switchbot-lock-ultra" target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Voir le SwitchBot Lock Ultra sur le site de SwitchBot (nouvel onglet)">Voir le produit <span
+                aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="device-card">
+          <div class="device-media">
+            <span class="device-badge">Notre choix</span>
+            <img src="assets/materiel/switchbot-lock-pro-matter.webp"
+              alt="Serrure connectée SwitchBot Lock Pro Matter Enabled avec l'application mobile" width="800"
+              height="600" loading="lazy" decoding="async">
+          </div>
+          <div class="device-body">
+            <p class="device-meta">SwitchBot · Wi-Fi intégré</p>
+            <h4 class="device-name">SwitchBot Lock Pro Matter Enabled</h4>
+            <p class="device-desc">Le choix le plus simple pour ouvrir à distance : son Wi-Fi intégré évite d'acheter un
+              Hub SwitchBot.</p>
+            <p class="device-facts-label">À savoir</p>
+            <ul class="device-facts">
+              <li class="device-fact--important">Wi-Fi intégré : aucun Hub requis</li>
+              <li>S'installe sans changer votre serrure</li>
+              <li>Deux batteries rechargeables</li>
+            </ul>
+            <a class="device-link" href="https://eu.switch-bot.com/products/switchbot-lock-pro-matter-enabled"
+              target="_blank" rel="noopener noreferrer"
+              aria-label="Voir le SwitchBot Lock Pro Matter Enabled sur le site de SwitchBot (nouvel onglet)">Voir le
+              produit <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="device-card">
+          <div class="device-media">
+            <img src="assets/materiel/nuki-smart-lock-pro.webp"
+              alt="Serrure connectée Nuki Smart Lock Pro en acier inoxydable" width="800" height="600" loading="lazy"
+              decoding="async">
+          </div>
+          <div class="device-body">
+            <p class="device-meta">Nuki · Wi-Fi intégré</p>
+            <h4 class="device-name">Nuki Smart Lock Pro (5e génération)</h4>
+            <p class="device-desc">La référence européenne : Wi-Fi intégré, installation sur votre cylindre existant et
+              batterie rechargeable.</p>
+            <p class="device-facts-label">À savoir</p>
+            <ul class="device-facts">
+              <li class="device-fact--important">Aucun Hub ni pont nécessaire</li>
+              <li>S'installe sur votre cylindre existant</li>
+              <li>Batterie rechargeable</li>
+            </ul>
+            <a class="device-link" href="https://nuki.io/fr/produits/smart-lock-pro-5eme-gen" target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Voir la Nuki Smart Lock Pro 5e génération sur le site de Nuki (nouvel onglet)">Voir le produit
+              <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="device-decision" aria-labelledby="materiel-choisir">
+      <h3 id="materiel-choisir">Quel ensemble choisir ?</h3>
+      <div class="device-decision-grid">
+        <div class="device-decision-item">
+          <h4>Vous prenez un Shelly pour l'entrée</h4>
+          <p>Choisissez le <strong>SwitchBot Lock Pro Matter Enabled</strong> : son Wi-Fi intégré ne demande aucun Hub.
+            La <strong>Nuki Smart Lock Pro</strong> fonctionne aussi sans Hub.</p>
+        </div>
+        <div class="device-decision-item">
+          <h4>Vous prenez un SwitchBot Bot Rechargeable pour l'entrée</h4>
+          <p>Un Hub SwitchBot est déjà nécessaire. Le <strong>SwitchBot Lock Ultra</strong> est alors le meilleur
+            choix : le même Hub peut piloter le Bot et la serrure, à condition que les deux appareils soient à portée
+            Bluetooth du Hub (les murs réduisent la portée).</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="guides-note">Toutes les installations ne sont pas compatibles : la marche à suivre dépend de votre
+      interphone, de votre portail ou de votre serrure. Pas sûr de ce qu'il vous faut ? On vous conseille le bon
+      matériel lors de l'inscription. Des guides d'installation détaillés arrivent bientôt sur notre blog.</p>
   </section>
 
   <!-- Pricing -->
@@ -435,7 +594,7 @@
           <p class="price">5&nbsp;€</p>
           <p class="price-unit">par logement · par mois</p>
         </div>
-        <p class="price-sub">Seulement les mois où votre logement est utilisé</p>
+        <!-- p class="price-sub">Seulement les mois où votre logement est utilisé</p -->
         <ul class="price-features">
           <li>Logement inoccupé ? 0 € ce mois-là</li>
           <li>Tous vos appareils inclus</li>
@@ -450,12 +609,11 @@
           <p class="price">50&nbsp;€</p>
           <p class="price-unit">par logement · par an</p>
         </div>
-        <p class="price-sub">Usage illimité toute l'année</p>
+        <!-- p class="price-sub">Usage illimité toute l'année</p -->
         <ul class="price-features">
-          <li>17 % de réduction</li>
-          <li>Ouvertures illimitées, 12 mois</li>
+          <li>Ouvertures illimitées</li>
           <li>Tous vos appareils inclus</li>
-          <li>Idéal pour louer toute l'année</li>
+          <li>Engagement 12 mois</li>
         </ul>
         <a class="btn-hero" href="#inscription" data-cta="pricing-annual">S'inscrire</a>
       </div>
@@ -466,11 +624,7 @@
   <!-- Early access CTA -->
   <section class="cta" id="inscription">
     <div class="container">
-      <h2>Rejoignez la liste d'attente</h2>
-
-      <p>Le service ouvre bientôt ses inscriptions. Laissez votre e-mail et, si vous le souhaitez, précisez votre profil
-        et le nombre de vos logements : vous serez <strong>prévenu au lancement</strong>, avec le
-        <strong>tarif de lancement</strong>.</p>
+      <h2>Rejoignez-nous</h2>
 
       <form class="waitlist-form" id="waitlist-form">
         <div class="honeypot">
@@ -506,9 +660,16 @@
           <div class="range-scale"><span>1</span><span>99+</span></div>
         </div>
 
+        <div class="form-field">
+          <label class="checkbox-option">
+            <input type="checkbox" id="installation" name="installation">
+            <span>J'ai besoin de me faire installer le matériel</span>
+          </label>
+        </div>
+
         <p class="form-hint">Votre e-mail suffit. Vous pouvez modifier ces informations si vous le souhaitez.</p>
 
-        <button type="submit" id="submit-btn">S'inscrire</button>
+        <button type="submit" id="submit-btn">Me contacter</button>
       </form>
       <div id="form-message" class="form-message"></div>
       <p class="privacy-note">Vos données (e-mail, profil, nombre de logements) servent uniquement à vous recontacter et
@@ -523,16 +684,26 @@
 
     <details class="faq-item">
       <summary><span class="faq-question">De quels appareils ai-je besoin ?</span></summary>
-      <p class="faq-answer">Ça dépend de ce que vous voulez ouvrir : un module
-        <strong>Shelly</strong> pour l'interphone/le portail, un <strong>SwitchBot</strong> pour l'interphone/le portail
-        sans câblage, ou un <strong>Nuki</strong> pour l'interphone ou la porte. Pour ouvrir à la fois la porte de
-        l'immeuble et celle de l'appartement, il vous faut deux appareils.</p>
+      <p class="faq-answer">Ça dépend des portes à ouvrir : un module <strong>Shelly</strong> ou un
+        <strong>SwitchBot Bot Rechargeable</strong> pour l'interphone, le portail ou le garage, et une serrure connectée
+        <strong>SwitchBot</strong> ou <strong>Nuki</strong> pour la porte de l'appartement. Pour ouvrir à la fois la
+        porte de l'immeuble et celle de l'appartement, il vous faut deux appareils.</p>
     </details>
 
     <details class="faq-item">
       <summary><span class="faq-question">Mon interphone est-il compatible ?</span></summary>
       <p class="faq-answer">Oui — sezaam fonctionne avec tous les interphones. Certaines installations sont aussi simples
         qu'un branchement de fils ; d'autres peuvent demander un peu plus de travail.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="faq-question">Ai-je besoin d'un Hub SwitchBot ?</span></summary>
+      <p class="faq-answer">Pour ouvrir à distance un <strong>SwitchBot Bot Rechargeable</strong> ou un <strong>SwitchBot
+        Lock Ultra</strong> avec sezaam, oui : il faut un Hub SwitchBot compatible, vendu séparément. Le <strong>SwitchBot
+        Lock Pro Matter Enabled</strong> et la <strong>Nuki Smart Lock Pro</strong> ont un Wi-Fi intégré et n'en ont pas
+        besoin.</p>
+      <p class="faq-answer">Un même Hub compatible peut piloter le Bot et le Lock Ultra s'ils sont tous les deux à
+        portée Bluetooth du Hub. En revanche, le Lock Pro Matter Enabled ne peut pas servir de Hub pour le Bot.</p>
     </details>
 
     <details class="faq-item">

@@ -50,6 +50,8 @@
 
   --radius: 1rem;
   --radius-lg: 1.5rem;
+
+  --hex-size: 700px;
 }
 
 svg {
@@ -72,7 +74,7 @@ body {
   background-image:
     radial-gradient(circle at 50% -10%, rgba(0, 255, 194, 0.08), transparent 55%),
     url('hex-pattern.svg');
-  background-size: 100% 100%, 799px 799px;
+  background-size: 100% 100%, var(--hex-size) var(--hex-size);
   background-position: center top, center center;
   background-repeat: no-repeat, repeat;
   background-attachment: fixed, fixed;
@@ -865,7 +867,7 @@ body.nav-open {
 /* CTA */
 .cta {
   text-align: center;
-  background: linear-gradient(180deg, #16251F 0%, var(--bg) 100%);
+  /* background: linear-gradient(180deg, #16251F 0%, var(--bg) 100%); */
   color: var(--text);
   max-width: 100%;
   width: 100%;
@@ -1023,6 +1025,52 @@ fieldset.form-field legend {
 .profile-option input:focus-visible + span {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
+}
+
+.checkbox-option {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.7rem 0.85rem;
+  background: transparent;
+  border-radius: 0.4rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.checkbox-option input[type="checkbox"] {
+  flex: none;
+  width: 1.1rem;
+  height: 1.1rem;
+  margin: 0;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.checkbox-option span {
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--text-body);
+  transition: color 0.2s ease;
+}
+
+.checkbox-option:hover {
+  background: var(--accent-faint);
+}
+
+.checkbox-option:has(input:checked) {
+  background: var(--accent-soft);
+}
+
+.checkbox-option:has(input:checked) span {
+  color: var(--text);
+}
+
+.checkbox-option input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 0.25rem;
 }
 
 .field-label-row {
@@ -1471,15 +1519,35 @@ fieldset.form-field legend {
 }
 
 /* What you need (devices) */
+.device-group + .device-group {
+  margin-top: 3rem;
+}
+
+.device-group-head {
+  max-width: 44rem;
+  margin-bottom: 1.25rem;
+}
+
+.device-group-head h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.35rem;
+}
+
+.device-group-head p {
+  color: var(--text-body);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
 .device-grid {
   display: grid;
   grid-template-columns: 1fr;
   gap: 1.25rem;
 }
 
-@media (min-width: 500px) {
+@media (min-width: 900px) {
   .device-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
@@ -1487,46 +1555,231 @@ fieldset.form-field legend {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 1.75rem 1.5rem;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
-  gap: 0.6rem;
   text-align: left;
+  min-width: 0;
 }
 
-.device-tag {
-  display: inline-block;
-  align-self: flex-start;
+.device-media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  background: #fff;
+  padding: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid var(--border);
+}
+
+.device-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.device-badge {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 1;
+  padding: 0.3rem 0.65rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.device-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.65rem;
+  padding: 1.25rem 1.35rem 1.4rem;
+}
+
+.device-meta {
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.1em;
+  line-height: 1.4;
   text-transform: uppercase;
   color: var(--link);
 }
 
-.device-card h3 {
-  font-size: 1.5rem;
+.device-name {
   margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  color: var(--text);
 }
 
 .device-desc {
-  font-size: 1rem;
+  font-size: 0.95rem;
+  line-height: 1.55;
   color: var(--text-body);
-  flex: 1;
+}
+
+.device-facts-label {
+  margin-top: 0.15rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  line-height: 1.3;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.device-facts {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-top: -0.3rem;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--text-body);
+}
+
+.device-facts li {
+  position: relative;
+  padding-left: 1rem;
+}
+
+.device-facts li::before {
+  content: '';
+  position: absolute;
+  top: 0.55em;
+  left: 0;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.65;
+}
+
+.device-facts li.device-fact--important {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.device-facts li.device-fact--important::before {
+  opacity: 1;
 }
 
 .device-link {
-  margin-top: 0.25rem;
+  margin-top: auto;
+  padding-top: 0.75rem;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
   font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.device-link span {
+  transition: transform 0.2s ease;
+}
+
+.device-link:hover {
+  text-decoration: none;
+  color: var(--link-hover);
+}
+
+.device-link:hover span {
+  transform: translateX(3px);
+}
+
+.device-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+/* Horizontal cards on tablets, where one column would make images huge */
+@media (min-width: 640px) and (max-width: 899px) {
+  .device-card {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  }
+
+  .device-media {
+    aspect-ratio: auto;
+    height: 100%;
+    min-height: 250px;
+    border-bottom: 0;
+    border-right: 1px solid var(--border);
+  }
+}
+
+.device-decision {
+  margin-top: 2.75rem;
+  padding: 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+.device-decision h3 {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.device-decision-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 700px) {
+  .device-decision-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.device-decision-item {
+  padding: 1.1rem 1.15rem;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.device-decision-item h4 {
+  margin-bottom: 0.4rem;
+  font-family: 'Inter', system-ui, sans-serif;
   font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--text);
+}
+
+.device-decision-item p {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--text-body);
+}
+
+.device-decision-item strong {
+  color: var(--text);
+  font-weight: 600;
 }
 
 .guides-note {
-  margin-top: 1.75rem;
+  margin-top: 1.5rem;
   text-align: center;
   color: var(--text-muted);
   font-size: 0.95rem;
-  max-width: 42rem;
+  max-width: 44rem;
   margin-left: auto;
   margin-right: auto;
 }
@@ -1561,6 +1814,10 @@ footer a {
 }
 
 @media (max-width: 768px) {
+  :root {
+    --hex-size: 400px;
+  }
+
   .site-header {
     position: relative;
     z-index: 70;
@@ -1602,7 +1859,7 @@ footer a {
     background-image:
       radial-gradient(circle at 50% -10%, rgba(0, 255, 194, 0.08), transparent 55%),
       url('hex-pattern.svg');
-    background-size: 100% 100%, 799px 799px;
+    background-size: 100% 100%, var(--hex-size) var(--hex-size);
     background-position: center top, center center;
     background-repeat: no-repeat, repeat;
     overflow-y: auto;
@@ -1725,7 +1982,8 @@ footer a {
     animation: none;
   }
 
-  .nav-toggle-bar {
+  .nav-toggle-bar,
+  .device-link span {
     transition: none;
   }
 }

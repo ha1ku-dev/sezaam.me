@@ -24,6 +24,8 @@
         const hostTypeInput = form.querySelector('input[name="hostType"]:checked');
         const hostType = hostTypeInput ? hostTypeInput.value : 'particulier';
         const propertyCount = propertyCountInput ? parseInt(propertyCountInput.value, 10) : 1;
+        const installationInput = document.getElementById('installation');
+        const needsInstallation = installationInput ? installationInput.checked : false;
 
         // Disable button
         submitBtn.disabled = true;
@@ -38,7 +40,8 @@
             body: JSON.stringify({
               email: emailInput.value.trim(),
               hostType: hostType,
-              propertyCount: propertyCount
+              propertyCount: propertyCount,
+              needsInstallation: needsInstallation
             })
           });
 
@@ -52,12 +55,12 @@
           } else {
             showMessage(data.error || 'Une erreur est survenue. Réessayez.', 'error');
             submitBtn.disabled = false;
-            submitBtn.textContent = 'S\'inscrire';
+            submitBtn.textContent = 'Me contacter';
           }
         } catch (err) {
           showMessage('Une erreur est survenue. Réessayez.', 'error');
           submitBtn.disabled = false;
-          submitBtn.textContent = 'S\'inscrire';
+          submitBtn.textContent = 'Me contacter';
         }
       });
 

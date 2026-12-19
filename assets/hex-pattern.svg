@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <path
+    transform="translate(512 0) scale(-1 1)"
     fill="none"
     stroke="#00FFC2"
     stroke-opacity="0.09"
