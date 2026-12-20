@@ -48,6 +48,7 @@
   --success: #2EE6A8;
   --error: #FF6B6B;
 
+  --radius-sm: 0.5rem;
   --radius: 1rem;
   --radius-lg: 1.5rem;
 
@@ -119,6 +120,13 @@ a {
   text-decoration: none;
 }
 
+a,
+button,
+summary,
+label {
+  -webkit-tap-highlight-color: transparent;
+}
+
 a:hover {
   color: var(--link-hover);
   text-decoration: underline;
@@ -146,6 +154,7 @@ section {
   display: flex;
   align-items: center;
   gap: 0.85rem;
+  border-radius: var(--radius-sm);
   text-decoration: none;
 }
 
@@ -179,6 +188,7 @@ section {
   color: var(--text-body);
   font-size: 1.05rem;
   font-weight: 500;
+  border-radius: var(--radius-sm);
 }
 
 .site-nav a:hover {
@@ -216,6 +226,10 @@ body.nav-open {
   transform: scale(1.03);
 }
 
+.btn-small:active {
+  transform: scale(0.98);
+}
+
 /* Mobile navigation toggle */
 .nav-toggle {
   display: none;
@@ -235,7 +249,8 @@ body.nav-open {
   transition: background-color 0.2s ease;
 }
 
-.nav-toggle:hover {
+.nav-toggle:hover,
+.nav-toggle:active {
   background: var(--surface);
 }
 
@@ -525,9 +540,25 @@ body.nav-open {
   transform: scale(1.03);
 }
 
+.btn-hero:active {
+  transform: scale(0.98);
+}
+
 .btn-hero:focus-visible {
   outline: 3px solid var(--accent);
   outline-offset: 3px;
+}
+
+.site-nav a:focus-visible,
+.site-brand:focus-visible,
+.btn-small:focus-visible,
+.faq-item summary:focus-visible,
+.waitlist-form button:focus-visible,
+.reviews-dot:focus-visible,
+footer a:focus-visible,
+.privacy-note a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 /* Dynamic hero headline */
@@ -1026,20 +1057,35 @@ fieldset.form-field legend {
   display: flex;
   align-items: center;
   gap: 0.85rem;
-  padding: 0.8rem 0.95rem;
-  background: transparent;
-  border-radius: 0.5rem;
+  padding: 0.35rem 0;
   cursor: pointer;
-  transition: background-color 0.2s ease;
 }
 
 .checkbox-option input[type="checkbox"] {
   flex: none;
+  appearance: none;
+  -webkit-appearance: none;
   width: 1.4rem;
   height: 1.4rem;
   margin: 0;
-  accent-color: var(--accent);
+  background: var(--input-bg);
+  border: 1px solid var(--border);
+  border-radius: 0.35rem;
   cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.checkbox-option:hover input[type="checkbox"] {
+  border-color: var(--accent);
+}
+
+.checkbox-option input[type="checkbox"]:checked {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%2306211B' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3.5 8.5 6.5 11.5 12.5 4.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 0.85rem;
 }
 
 .checkbox-option span {
@@ -1050,22 +1096,14 @@ fieldset.form-field legend {
   transition: color 0.2s ease;
 }
 
-.checkbox-option:hover {
-  background: var(--accent-faint);
-}
-
-.checkbox-option:has(input:checked) {
-  background: var(--accent-soft);
-}
-
-.checkbox-option:has(input:checked) span {
+.checkbox-option:hover span,
+.checkbox-option input[type="checkbox"]:checked + span {
   color: var(--text);
 }
 
 .checkbox-option input:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
-  border-radius: 0.25rem;
 }
 
 .field-label-row {
@@ -1087,12 +1125,12 @@ fieldset.form-field legend {
   margin: 0;
   accent-color: var(--accent);
   cursor: pointer;
+  border-radius: 999px;
 }
 
 .waitlist-form input[type="range"]:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 4px;
-  border-radius: 999px;
 }
 
 .range-scale {
@@ -1127,6 +1165,10 @@ fieldset.form-field legend {
 .waitlist-form button:hover {
   background: var(--accent-hover);
   transform: scale(1.03);
+}
+
+.waitlist-form button:active:not(:disabled) {
+  transform: scale(0.98);
 }
 
 .waitlist-form button:disabled {
@@ -1178,6 +1220,7 @@ fieldset.form-field legend {
 .privacy-note a {
   color: var(--text-muted);
   text-decoration: underline;
+  border-radius: var(--radius-sm);
 }
 
 /* FAQ */
@@ -1201,6 +1244,7 @@ fieldset.form-field legend {
   padding: 1.3rem 0;
   cursor: pointer;
   list-style: none;
+  border-radius: var(--radius-sm);
 }
 
 .faq-item summary::-webkit-details-marker {
@@ -1208,19 +1252,16 @@ fieldset.form-field legend {
 }
 
 .faq-item summary::after {
-  content: '+';
+  content: '';
   flex: 0 0 3.4rem;
   width: 3.4rem;
   height: 3.4rem;
-  background: none;
-  color: var(--accent);
-  font-family: 'Inter', system-ui, sans-serif;
-  font-weight: 300;
-  font-size: 3.4rem;
-  line-height: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  background-image:
+    linear-gradient(var(--accent), var(--accent)),
+    linear-gradient(var(--accent), var(--accent));
+  background-position: center;
+  background-size: 1.9rem 2px, 2px 1.9rem;
+  background-repeat: no-repeat;
   transition: transform 0.2s ease;
 }
 
@@ -1325,12 +1366,12 @@ fieldset.form-field legend {
   display: flex;
   align-items: center;
   justify-content: center;
+  border-radius: var(--radius-sm);
 }
 
 .compat-list li:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 0.35rem;
-  border-radius: 0.25rem;
 }
 
 .compat-list img {
@@ -1681,6 +1722,7 @@ fieldset.form-field legend {
   gap: 0.4rem;
   font-weight: 600;
   font-size: 1.05rem;
+  border-radius: var(--radius-sm);
 }
 
 .device-link span {
@@ -1699,7 +1741,6 @@ fieldset.form-field legend {
 .device-link:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 4px;
-  border-radius: 4px;
 }
 
 /* Horizontal cards on tablets, where one column would make images huge */
@@ -1794,6 +1835,7 @@ footer p {
 
 footer a {
   color: var(--link);
+  border-radius: var(--radius-sm);
 }
 
 /* Mobile adjustments */
@@ -1876,7 +1918,8 @@ footer a {
     border-radius: 0.85rem;
   }
 
-  .site-nav a:hover {
+  .site-nav a:hover,
+  .site-nav a:active {
     background: var(--surface-2);
     text-decoration: none;
   }
@@ -1893,7 +1936,8 @@ footer a {
     border-radius: 999px;
   }
 
-  .site-nav a.nav-cta:hover {
+  .site-nav a.nav-cta:hover,
+  .site-nav a.nav-cta:active {
     background: var(--accent-hover);
     color: var(--accent-ink);
   }
@@ -1991,6 +2035,7 @@ footer a {
   }
 
   .nav-toggle-bar,
+  .faq-item summary::after,
   .device-link span {
     transition: none;
   }
