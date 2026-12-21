@@ -373,7 +373,7 @@ body.nav-open {
 .phone::after {
   content: '';
   position: absolute;
-  bottom: 12px;
+  bottom: 22px;
   left: 50%;
   transform: translateX(-50%);
   width: 96px;
@@ -387,6 +387,7 @@ body.nav-open {
   height: 100%;
   background: var(--bg);
   border-radius: 1.8rem;
+  box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.85);
   padding: 2.5rem var(--screen-pad) 0.75rem;
   display: flex;
   flex-direction: column;
@@ -755,6 +756,14 @@ footer a:focus-visible,
 
 .showcase-item svg {
   stroke-width: 1.8;
+}
+
+.showcase-items--activity .showcase-item {
+  border-color: var(--border);
+}
+
+.showcase-items--activity .activity-item-body {
+  padding-left: 0;
 }
 
 .key-item-icon {
@@ -1583,18 +1592,15 @@ fieldset.form-field legend {
   color: var(--text-body);
 }
 
-/* Compatible with */
+/* Compatible with — inline in the hero copy */
 .compat {
-  background: color-mix(in srgb, var(--surface) 60%, transparent);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  text-align: center;
-  padding: 2.5rem 1.5rem 2.75rem;
+  margin-top: 2.25rem;
+  text-align: left;
 }
 
 .compat-label {
-  margin: 0 0 2.15rem;
-  font-size: 0.95rem;
+  margin: 0 0 0.85rem;
+  font-size: 0.85rem;
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -1604,9 +1610,9 @@ fieldset.form-field legend {
 .compat-list {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
+  justify-content: flex-start;
   align-items: center;
-  gap: 1.25rem 3.5rem;
+  gap: 0.9rem 1.75rem;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -1633,11 +1639,11 @@ fieldset.form-field legend {
 }
 
 .compat-list .compat-mark {
-  height: 1.75rem;
+  height: 1.5rem;
 }
 
 .compat-list .compat-word {
-  height: 1.2rem;
+  height: 1rem;
 }
 
 /* Brand-name tooltip on hover/focus */
@@ -2220,6 +2226,14 @@ footer a {
 
   .phone {
     --phone-w: 255px;
+  }
+
+  .compat {
+    text-align: center;
+  }
+
+  .compat-list {
+    justify-content: center;
   }
 }
 
