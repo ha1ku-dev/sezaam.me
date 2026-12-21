@@ -112,9 +112,8 @@ identification only.
 | `shelly-1-gen3.webp` | Shelly 1 Gen3 | <https://www.shelly.com/products/shelly-1-gen3> |
 | `shelly-1-mini-gen3.webp` | Shelly 1 Mini Gen3 | <https://www.shelly.com/products/shelly-1-mini-gen3> |
 | `switchbot-bot-rechargeable.webp` | SwitchBot Bot Rechargeable | <https://eu.switch-bot.com/products/switchbot-bot-rechargeable> |
-| `switchbot-lock-ultra.webp` | SwitchBot Lock Ultra | <https://eu.switch-bot.com/products/switchbot-lock-ultra> |
+| `switchbot-lock-ultra.webp` | SwitchBot Lock Ultra + Hub Mini Matter | <https://eu.switch-bot.com/products/switchbot-lock-ultra?variant=52004625842546> |
 | `switchbot-lock-pro-matter.webp` | SwitchBot Lock Pro Matter Enabled | <https://eu.switch-bot.com/products/switchbot-lock-pro-matter-enabled> |
-| `nuki-smart-lock-pro.webp` | Nuki Smart Lock Pro (5th gen) | <https://nuki.io/fr/produits/smart-lock-pro-5eme-gen> |
 
 When replacing a photo, keep the 4:3 ratio (800×600), white background, and update
 the product link and alt text in `index.html` if the model changes.

@@ -48,7 +48,6 @@
     </a>
     <nav class="site-nav" id="site-nav" aria-label="Navigation principale">
       <a href="#fonctionnalites">Fonctionnalités</a>
-      <a href="#comment-ca-marche">Comment ça marche</a>
       <a href="#materiel">Matériel</a>
       <a href="#tarifs">Tarifs</a>
       <a href="#faq">FAQ</a>
@@ -197,47 +196,6 @@
   </section>
 
   <!-- Compatible with is shown in the hero copy above -->
-
-
-  <!-- Reviews — full width -->
-  <section class="reviews-section" id="reviews">
-    <h2>Ce qu'en disent les voyageurs</h2>
-
-    <!-- Desktop: infinite marquee -->
-    <div class="carousel-wrapper">
-      <div class="carousel-fade-left"></div>
-      <div class="carousel-track" id="reviews-carousel">
-        <div class="carousel-item"><img src="assets/review_0.png" alt="Avis voyageur"></div>
-        <div class="carousel-item"><img src="assets/review_1.png" alt="Avis voyageur"></div>
-        <div class="carousel-item"><img src="assets/review_2.png" alt="Avis voyageur"></div>
-        <div class="carousel-item"><img src="assets/review_3.png" alt="Avis voyageur"></div>
-        <div class="carousel-item"><img src="assets/review_4.png" alt="Avis voyageur"></div>
-        <div class="carousel-item"><img src="assets/review_5.png" alt="Avis voyageur"></div>
-        <div class="carousel-item"><img src="assets/review_6.png" alt="Avis voyageur"></div>
-        <div class="carousel-item"><img src="assets/review_7.png" alt="Avis voyageur"></div>
-        <div class="carousel-item"><img src="assets/review_8.png" alt="Avis voyageur"></div>
-        <div class="carousel-item"><img src="assets/review_9.png" alt="Avis voyageur"></div>
-      </div>
-      <div class="carousel-fade-right"></div>
-    </div>
-
-    <!-- Mobile: snap gallery -->
-    <div class="reviews-gallery" id="reviews-gallery">
-      <div class="reviews-gallery-track" id="reviews-gallery-track">
-        <div class="reviews-gallery-item"><img src="assets/review_0.png" alt="Avis voyageur"></div>
-        <div class="reviews-gallery-item"><img src="assets/review_1.png" alt="Avis voyageur"></div>
-        <div class="reviews-gallery-item"><img src="assets/review_2.png" alt="Avis voyageur"></div>
-        <div class="reviews-gallery-item"><img src="assets/review_3.png" alt="Avis voyageur"></div>
-        <div class="reviews-gallery-item"><img src="assets/review_4.png" alt="Avis voyageur"></div>
-        <div class="reviews-gallery-item"><img src="assets/review_5.png" alt="Avis voyageur"></div>
-        <div class="reviews-gallery-item"><img src="assets/review_6.png" alt="Avis voyageur"></div>
-        <div class="reviews-gallery-item"><img src="assets/review_7.png" alt="Avis voyageur"></div>
-        <div class="reviews-gallery-item"><img src="assets/review_8.png" alt="Avis voyageur"></div>
-        <div class="reviews-gallery-item"><img src="assets/review_9.png" alt="Avis voyageur"></div>
-      </div>
-      <div class="reviews-dots" id="reviews-dots"></div>
-    </div>
-  </section>
 
   <!-- Features -->
   <section id="fonctionnalites">
@@ -540,13 +498,7 @@
     <h2 id="materiel-title">Matériel</h2>
     <p class="section-sub">Choisissez le matériel qui correspond à vos besoins.</p>
 
-    <div class="device-group" aria-labelledby="materiel-immeuble">
-      <div class="device-group-head">
-        <h3 id="materiel-immeuble">Entrée d'immeuble, portail &amp; garage</h3>
-        <p>Interphone, portail ou porte de garage : choisissez entre la fiabilité du filaire et la simplicité du
-          sans-câblage.</p>
-      </div>
-
+    <div class="device-group">
       <div class="device-grid">
         <article class="device-card">
           <div class="device-media">
@@ -555,7 +507,7 @@
               height="600" loading="lazy" decoding="async">
           </div>
           <div class="device-body">
-            <p class="device-meta">Shelly · Filaire</p>
+            <p class="device-meta">Porte d'immeuble / portail</p>
             <h4 class="device-name">Shelly 1 Gen3</h4>
             <p class="device-desc">Le choix le plus économique et le plus fiable pour piloter votre interphone, votre
               portail ou votre porte de garage.</p>
@@ -578,7 +530,7 @@
               width="800" height="600" loading="lazy" decoding="async">
           </div>
           <div class="device-body">
-            <p class="device-meta">Shelly · Filaire · Compact</p>
+            <p class="device-meta">Porte d'immeuble / portail</p>
             <h4 class="device-name">Shelly 1 Mini Gen3</h4>
             <p class="device-desc">Le même principe que le Shelly 1, dans un boîtier plus petit lorsque la place manque
               dans l'installation.</p>
@@ -597,72 +549,13 @@
 
         <article class="device-card">
           <div class="device-media">
-            <img src="assets/materiel/switchbot-bot-rechargeable.webp"
-              alt="SwitchBot Bot Rechargeable, petit boîtier blanc avec un bras motorisé" width="800" height="600"
-              loading="lazy" decoding="async">
-          </div>
-          <div class="device-body">
-            <p class="device-meta">SwitchBot · Sans câblage</p>
-            <h4 class="device-name">SwitchBot Bot Rechargeable</h4>
-            <p class="device-desc">La solution sans câblage : il appuie sur le bouton existant et s'installe vous-même
-              en quelques minutes.</p>
-            <p class="device-facts-label">À savoir</p>
-            <ul class="device-facts">
-              <li class="device-fact--important">Hub SwitchBot requis pour l'ouverture à distance (vendu séparément)
-              </li>
-              <li>Batterie rechargeable intégrée : aucune pile à remplacer (recharge USB-C)</li>
-              <li>Plus cher qu'un Shelly</li>
-            </ul>
-            <a class="device-link" href="https://eu.switch-bot.com/products/switchbot-bot-rechargeable" target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Voir le SwitchBot Bot Rechargeable sur le site de SwitchBot (nouvel onglet)">Voir le produit
-              <span aria-hidden="true">→</span></a>
-          </div>
-        </article>
-      </div>
-    </div>
-
-    <div class="device-group" aria-labelledby="materiel-appartement">
-      <div class="device-group-head">
-        <h3 id="materiel-appartement">Porte de l'appartement</h3>
-        <p>Serrures connectées SwitchBot et Nuki : à choisir selon que vous utilisez déjà un Hub SwitchBot ou non.</p>
-      </div>
-
-      <div class="device-grid">
-        <article class="device-card">
-          <div class="device-media">
-            <img src="assets/materiel/switchbot-lock-ultra.webp"
-              alt="Serrure connectée SwitchBot Lock Ultra noire avec ses accessoires" width="800" height="600"
-              loading="lazy" decoding="async">
-          </div>
-          <div class="device-body">
-            <p class="device-meta">SwitchBot · Idéal avec un Hub</p>
-            <h4 class="device-name">SwitchBot Lock Ultra</h4>
-            <p class="device-desc">Le modèle le plus complet de SwitchBot : moteur rapide et silencieux, batterie
-              rechargeable avec pile de secours.</p>
-            <p class="device-facts-label">À savoir</p>
-            <ul class="device-facts">
-              <li class="device-fact--important">Hub SwitchBot requis pour l'ouverture à distance (vendu séparément)
-              </li>
-              <li>S'installe sans changer votre serrure</li>
-              <li>Batterie de secours intégrée</li>
-            </ul>
-            <a class="device-link" href="https://eu.switch-bot.com/products/switchbot-lock-ultra" target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Voir le SwitchBot Lock Ultra sur le site de SwitchBot (nouvel onglet)">Voir le produit <span
-                aria-hidden="true">→</span></a>
-          </div>
-        </article>
-
-        <article class="device-card">
-          <div class="device-media">
             <span class="device-badge">Notre choix</span>
             <img src="assets/materiel/switchbot-lock-pro-matter.webp"
               alt="Serrure connectée SwitchBot Lock Pro Matter Enabled avec l'application mobile" width="800"
               height="600" loading="lazy" decoding="async">
           </div>
           <div class="device-body">
-            <p class="device-meta">SwitchBot · Wi-Fi intégré</p>
+            <p class="device-meta">Porte d'appartement</p>
             <h4 class="device-name">SwitchBot Lock Pro Matter Enabled</h4>
             <p class="device-desc">Le choix le plus simple pour ouvrir à distance : son Wi-Fi intégré évite d'acheter un
               Hub SwitchBot.</p>
@@ -678,28 +571,58 @@
               produit <span aria-hidden="true">→</span></a>
           </div>
         </article>
+      </div>
+    </div>
+
+    <div class="device-group">
+      <div class="device-grid device-grid--two">
+        <article class="device-card">
+          <div class="device-media">
+            <img src="assets/materiel/switchbot-bot-rechargeable.webp"
+              alt="SwitchBot Bot Rechargeable, petit boîtier blanc avec un bras motorisé" width="800" height="600"
+              loading="lazy" decoding="async">
+          </div>
+          <div class="device-body">
+            <p class="device-meta">Porte d'immeuble / portail</p>
+            <h4 class="device-name">SwitchBot Bot Rechargeable</h4>
+            <p class="device-desc">La solution sans câblage : il appuie sur le bouton existant et s'installe vous-même
+              en quelques minutes.</p>
+            <p class="device-facts-label">À savoir</p>
+            <ul class="device-facts">
+              <li class="device-fact--important">Ouverture à distance via le Hub Mini Matter du Lock Ultra</li>
+              <li>Batterie rechargeable intégrée : aucune pile à remplacer (recharge USB-C)</li>
+              <li>Plus cher qu'un Shelly</li>
+            </ul>
+            <a class="device-link" href="https://eu.switch-bot.com/products/switchbot-bot-rechargeable" target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Voir le SwitchBot Bot Rechargeable sur le site de SwitchBot (nouvel onglet)">Voir le produit
+              <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
 
         <article class="device-card">
           <div class="device-media">
-            <img src="assets/materiel/nuki-smart-lock-pro.webp"
-              alt="Serrure connectée Nuki Smart Lock Pro en acier inoxydable" width="800" height="600" loading="lazy"
-              decoding="async">
+            <img src="assets/materiel/switchbot-lock-ultra.webp"
+              alt="Serrure connectée SwitchBot Lock Ultra noire avec ses accessoires" width="800" height="600"
+              loading="lazy" decoding="async">
           </div>
           <div class="device-body">
-            <p class="device-meta">Nuki · Wi-Fi intégré</p>
-            <h4 class="device-name">Nuki Smart Lock Pro (5e génération)</h4>
-            <p class="device-desc">La référence européenne : Wi-Fi intégré, installation sur votre cylindre existant et
-              batterie rechargeable.</p>
+            <p class="device-meta">Porte d'appartement</p>
+            <h4 class="device-name">SwitchBot Lock Ultra + Hub Mini Matter</h4>
+            <p class="device-desc">Le modèle le plus complet de SwitchBot, livré avec le Hub Mini Matter : moteur rapide
+              et silencieux, batterie rechargeable avec pile de secours.</p>
             <p class="device-facts-label">À savoir</p>
             <ul class="device-facts">
-              <li class="device-fact--important">Aucun Hub ni pont nécessaire</li>
-              <li>S'installe sur votre cylindre existant</li>
-              <li>Batterie rechargeable</li>
+              <li class="device-fact--important">Hub Mini Matter inclus : ouverture à distance sans achat supplémentaire
+              </li>
+              <li>S'installe sans changer votre serrure</li>
+              <li>Batterie de secours intégrée</li>
             </ul>
-            <a class="device-link" href="https://nuki.io/fr/produits/smart-lock-pro-5eme-gen" target="_blank"
+            <a class="device-link"
+              href="https://eu.switch-bot.com/products/switchbot-lock-ultra?variant=52004625842546" target="_blank"
               rel="noopener noreferrer"
-              aria-label="Voir la Nuki Smart Lock Pro 5e génération sur le site de Nuki (nouvel onglet)">Voir le produit
-              <span aria-hidden="true">→</span></a>
+              aria-label="Voir le SwitchBot Lock Ultra + Hub Mini Matter sur le site de SwitchBot (nouvel onglet)">Voir
+              le produit <span aria-hidden="true">→</span></a>
           </div>
         </article>
       </div>
@@ -709,15 +632,14 @@
       <h3 id="materiel-choisir">Quel ensemble choisir ?</h3>
       <div class="device-decision-grid">
         <div class="device-decision-item">
-          <h4>Vous prenez un Shelly pour l'entrée</h4>
-          <p>Choisissez le <strong>SwitchBot Lock Pro Matter Enabled</strong> : son Wi-Fi intégré ne demande aucun Hub.
-            La <strong>Nuki Smart Lock Pro</strong> fonctionne aussi sans Hub.</p>
+          <h4>Un Shelly pour l'entrée</h4>
+          <p>Associez-le au <strong>SwitchBot Lock Pro Matter Enabled</strong> : son Wi-Fi intégré ne demande aucun
+            Hub.</p>
         </div>
         <div class="device-decision-item">
-          <h4>Vous prenez un SwitchBot Bot Rechargeable pour l'entrée</h4>
-          <p>Un Hub SwitchBot est déjà nécessaire. Le <strong>SwitchBot Lock Ultra</strong> est alors le meilleur
-            choix : le même Hub peut piloter le Bot et la serrure, à condition que les deux appareils soient à portée
-            Bluetooth du Hub (les murs réduisent la portée).</p>
+          <h4>Un SwitchBot Bot pour l'entrée</h4>
+          <p>Associez-le au <strong>SwitchBot Lock Ultra + Hub Mini Matter</strong> : le hub inclus pilote aussi le
+            Bot, à condition que les deux appareils soient à portée Bluetooth du Hub (les murs réduisent la portée).</p>
         </div>
       </div>
     </div>
@@ -763,6 +685,104 @@
       </div>
     </div>
 
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <h2>FAQ</h2>
+
+    <details class="faq-item">
+      <summary><span class="faq-question">De quels appareils ai-je besoin ?</span></summary>
+      <p class="faq-answer">Ça dépend des portes à ouvrir : un module <strong>Shelly</strong> ou un
+        <strong>SwitchBot Bot Rechargeable</strong> pour l'interphone, le portail ou le garage, et une serrure connectée
+        <strong>SwitchBot</strong> ou <strong>Nuki</strong> pour la porte de l'appartement. Pour ouvrir à la fois la
+        porte de l'immeuble et celle de l'appartement, il vous faut deux appareils.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="faq-question">Mon interphone est-il compatible ?</span></summary>
+      <p class="faq-answer">Oui — sezaam fonctionne avec tous les interphones. Certaines installations sont aussi simples
+        qu'un branchement de fils ; d'autres peuvent demander un peu plus de travail.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="faq-question">Ai-je besoin d'un Hub SwitchBot ?</span></summary>
+      <p class="faq-answer">Le <strong>SwitchBot Lock Ultra + Hub Mini Matter</strong> inclut le Hub : il permet
+        d'ouvrir à distance la serrure et un <strong>SwitchBot Bot Rechargeable</strong> à condition que les deux
+        appareils soient à portée Bluetooth du Hub (les murs réduisent la portée). Le <strong>SwitchBot Lock Pro Matter
+        Enabled</strong> et la <strong>Nuki Smart Lock Pro</strong> ont un Wi-Fi intégré et n'ont besoin d'aucun Hub ;
+        le Lock Pro ne peut pas non plus servir de Hub pour le Bot.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="faq-question">Comment suis-je facturé ?</span></summary>
+      <p class="faq-answer">Mensuel : <strong>5 € par logement et par mois, uniquement les mois où le logement est utilisé</strong>
+        (une ouverture de porte ce mois-là). Si votre logement est vacant, vous ne payez rien. Vous pouvez aussi choisir
+        l'abonnement annuel : 50 € par logement et par an, usage illimité.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="faq-question">Que se passe-t-il si mon logement est vacant plusieurs mois ?</span></summary>
+      <p class="faq-answer">Rien — aucun prélèvement. Avec la formule mensuelle, vous ne payez que les mois où une porte
+        est réellement ouverte. Un logement inoccupé ne vous coûte pas un centime.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="faq-question">Est-ce que mes voyageurs doivent installer une application ?</span></summary>
+      <p class="faq-answer">Non. Ils reçoivent un lien avec un code, ouvrent la page dans leur navigateur, et entrent le
+        code pour ouvrir la porte. C'est tout.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="faq-question">Est-ce sécurisé ?</span></summary>
+      <p class="faq-answer">Absolument. Contrairement aux digicodes traditionnels, sezaam limite le nombre de tentatives,
+        vous permet de renouveler les codes aussi souvent que nécessaire, et chaque code expire à la fin du séjour.</p>
+      <p class="faq-answer">Toutes les données sont chiffrées en transit (TLS) et au repos (AES-256).</p>
+    </details>
+
+    <details class="faq-item">
+      <summary><span class="faq-question">Puis-je résilier à tout moment ?</span></summary>
+      <p class="faq-answer">Oui. La formule mensuelle est résiliable à tout moment. L'abonnement annuel court sur 12 mois,
+        puis se renouvelle si vous le souhaitez.</p>
+    </details>
+
+    <p class="faq-note">Si vous avez d'autres questions n'hésitez pas à nous écrire !</p>
+  </section>
+
+  <!-- Reviews — full width -->
+  <section class="reviews-section" id="reviews">
+    <h2>Ce qu'en disent les voyageurs</h2>
+
+    <!-- Desktop: infinite marquee -->
+    <div class="carousel-wrapper">
+      <div class="carousel-fade-left"></div>
+      <div class="carousel-track" id="reviews-carousel">
+        <div class="carousel-item"><img src="assets/review_0.png" alt="Avis voyageur de Ville : check-in autonome avec messages proactifs, « le meilleur auto-check-in »"></div>
+        <div class="carousel-item"><img src="assets/review_1.png" alt="Avis 5 étoiles de Nandini : un hôte très accessible et un check-in très simple"></div>
+        <div class="carousel-item"><img src="assets/review_2.png" alt="Avis 5 étoiles de Melanie : un check-in superbement décrit et sans complication"></div>
+        <div class="carousel-item"><img src="assets/review_3.png" alt="Avis 5 étoiles de Cory : un check-in fluide, « je reviendrai absolument »"></div>
+        <div class="carousel-item"><img src="assets/review_4.png" alt="Avis 5 étoiles de Dane : un check-in direct et une communication parfaite"></div>
+        <div class="carousel-item"><img src="assets/review_5.png" alt="Avis 5 étoiles de Paul : des instructions claires pour entrer dans le studio"></div>
+        <div class="carousel-item"><img src="assets/review_6.png" alt="Avis 5 étoiles de John : un check-in super facile"></div>
+        <div class="carousel-item"><img src="assets/review_7.png" alt="Avis 5 étoiles de Ruoxi : un logement facile à trouver et un check-in simple"></div>
+      </div>
+      <div class="carousel-fade-right"></div>
+    </div>
+
+    <!-- Mobile: snap gallery -->
+    <div class="reviews-gallery" id="reviews-gallery">
+      <div class="reviews-gallery-track" id="reviews-gallery-track">
+        <div class="reviews-gallery-item"><img src="assets/review_0.png" alt="Avis voyageur de Ville : check-in autonome avec messages proactifs, « le meilleur auto-check-in »"></div>
+        <div class="reviews-gallery-item"><img src="assets/review_1.png" alt="Avis 5 étoiles de Nandini : un hôte très accessible et un check-in très simple"></div>
+        <div class="reviews-gallery-item"><img src="assets/review_2.png" alt="Avis 5 étoiles de Melanie : un check-in superbement décrit et sans complication"></div>
+        <div class="reviews-gallery-item"><img src="assets/review_3.png" alt="Avis 5 étoiles de Cory : un check-in fluide, « je reviendrai absolument »"></div>
+        <div class="reviews-gallery-item"><img src="assets/review_4.png" alt="Avis 5 étoiles de Dane : un check-in direct et une communication parfaite"></div>
+        <div class="reviews-gallery-item"><img src="assets/review_5.png" alt="Avis 5 étoiles de Paul : des instructions claires pour entrer dans le studio"></div>
+        <div class="reviews-gallery-item"><img src="assets/review_6.png" alt="Avis 5 étoiles de John : un check-in super facile"></div>
+        <div class="reviews-gallery-item"><img src="assets/review_7.png" alt="Avis 5 étoiles de Ruoxi : un logement facile à trouver et un check-in simple"></div>
+      </div>
+      <div class="reviews-dots" id="reviews-dots"></div>
+    </div>
   </section>
 
   <!-- Early access CTA -->
@@ -820,69 +840,6 @@
         à préparer le lancement — <a href="confidentialite.html">en savoir plus</a>.</p>
     </div>
 
-  </section>
-
-  <!-- FAQ -->
-  <section class="faq" id="faq">
-    <h2>FAQ</h2>
-
-    <details class="faq-item">
-      <summary><span class="faq-question">De quels appareils ai-je besoin ?</span></summary>
-      <p class="faq-answer">Ça dépend des portes à ouvrir : un module <strong>Shelly</strong> ou un
-        <strong>SwitchBot Bot Rechargeable</strong> pour l'interphone, le portail ou le garage, et une serrure connectée
-        <strong>SwitchBot</strong> ou <strong>Nuki</strong> pour la porte de l'appartement. Pour ouvrir à la fois la
-        porte de l'immeuble et celle de l'appartement, il vous faut deux appareils.</p>
-    </details>
-
-    <details class="faq-item">
-      <summary><span class="faq-question">Mon interphone est-il compatible ?</span></summary>
-      <p class="faq-answer">Oui — sezaam fonctionne avec tous les interphones. Certaines installations sont aussi simples
-        qu'un branchement de fils ; d'autres peuvent demander un peu plus de travail.</p>
-    </details>
-
-    <details class="faq-item">
-      <summary><span class="faq-question">Ai-je besoin d'un Hub SwitchBot ?</span></summary>
-      <p class="faq-answer">Pour ouvrir à distance un <strong>SwitchBot Bot Rechargeable</strong> ou un <strong>SwitchBot
-        Lock Ultra</strong> avec sezaam, oui : il faut un Hub SwitchBot compatible, vendu séparément. Le <strong>SwitchBot
-        Lock Pro Matter Enabled</strong> et la <strong>Nuki Smart Lock Pro</strong> ont un Wi-Fi intégré et n'en ont pas
-        besoin.</p>
-      <p class="faq-answer">Un même Hub compatible peut piloter le Bot et le Lock Ultra s'ils sont tous les deux à
-        portée Bluetooth du Hub. En revanche, le Lock Pro Matter Enabled ne peut pas servir de Hub pour le Bot.</p>
-    </details>
-
-    <details class="faq-item">
-      <summary><span class="faq-question">Comment suis-je facturé ?</span></summary>
-      <p class="faq-answer">Mensuel : <strong>5 € par logement et par mois, uniquement les mois où le logement est utilisé</strong>
-        (une ouverture de porte ce mois-là). Si votre logement est vacant, vous ne payez rien. Vous pouvez aussi choisir
-        l'abonnement annuel : 50 € par logement et par an, usage illimité.</p>
-    </details>
-
-    <details class="faq-item">
-      <summary><span class="faq-question">Que se passe-t-il si mon logement est vacant plusieurs mois ?</span></summary>
-      <p class="faq-answer">Rien — aucun prélèvement. Avec la formule mensuelle, vous ne payez que les mois où une porte
-        est réellement ouverte. Un logement inoccupé ne vous coûte pas un centime.</p>
-    </details>
-
-    <details class="faq-item">
-      <summary><span class="faq-question">Est-ce que mes voyageurs doivent installer une application ?</span></summary>
-      <p class="faq-answer">Non. Ils reçoivent un lien avec un code, ouvrent la page dans leur navigateur, et entrent le
-        code pour ouvrir la porte. C'est tout.</p>
-    </details>
-
-    <details class="faq-item">
-      <summary><span class="faq-question">Est-ce sécurisé ?</span></summary>
-      <p class="faq-answer">Absolument. Contrairement aux digicodes traditionnels, sezaam limite le nombre de tentatives,
-        vous permet de renouveler les codes aussi souvent que nécessaire, et chaque code expire à la fin du séjour.</p>
-      <p class="faq-answer">Toutes les données sont chiffrées en transit (TLS) et au repos (AES-256).</p>
-    </details>
-
-    <details class="faq-item">
-      <summary><span class="faq-question">Puis-je résilier à tout moment ?</span></summary>
-      <p class="faq-answer">Oui. La formule mensuelle est résiliable à tout moment. L'abonnement annuel court sur 12 mois,
-        puis se renouvelle si vous le souhaitez.</p>
-    </details>
-
-    <p class="faq-note">Si vous avez d'autres questions n'hésitez pas à nous écrire !</p>
   </section>
 
   <!-- Footer -->

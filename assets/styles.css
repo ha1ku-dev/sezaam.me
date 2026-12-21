@@ -917,7 +917,7 @@ footer a:focus-visible,
   display: grid;
   grid-template-columns: 1fr;
   grid-auto-rows: 1fr;
-  gap: var(--grid-gap);
+  gap: clamp(2.25rem, 3vw, 3rem);
 }
 
 @media (min-width: 500px) {
@@ -928,15 +928,11 @@ footer a:focus-visible,
 
 @media (min-width: 900px) {
   .features-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
 .feature-item {
-  border: 1px solid var(--border);
-  background: var(--surface);
-  border-radius: var(--radius);
-  overflow: hidden;
   display: flex;
   flex-direction: column;
 }
@@ -947,8 +943,8 @@ footer a:focus-visible,
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: 1.1rem;
-  padding: 2rem 1.5rem 0;
+  gap: 1.25rem;
+  padding: 2.5rem 0 0;
 }
 
 .feature-icon {
@@ -964,8 +960,8 @@ footer a:focus-visible,
 }
 
 .feature-icon svg {
-  width: 5rem;
-  height: 5rem;
+  width: 7rem;
+  height: 7rem;
   display: block;
 }
 
@@ -973,21 +969,21 @@ footer a:focus-visible,
   color: var(--text);
   margin: 0;
   font-weight: 600;
-  font-size: 1.45rem;
-  line-height: 1.3;
+  font-size: clamp(1.85rem, 3.1vw, 2.5rem);
+  line-height: 1.15;
 }
 
 .feature-desc {
   height: 100%;
   background: transparent;
   border-top: none;
-  padding: 1rem 1.5rem 2rem;
+  padding: 1.25rem 0 3rem;
   text-align: center;
 }
 
 .feature-desc p {
   margin: 0;
-  font-size: 1.1rem;
+  font-size: 1.15rem;
   color: var(--text-body);
 }
 
@@ -1698,7 +1694,7 @@ fieldset.form-field legend {
   margin-top: 1.75rem;
   margin-left: auto;
   margin-right: auto;
-  max-width: calc(10 * 380px + 9 * 2rem);
+  max-width: calc(8 * 380px + 7 * 2rem);
 }
 
 .carousel-track {
@@ -1818,22 +1814,6 @@ fieldset.form-field legend {
   margin-top: 4.25rem;
 }
 
-.device-group-head {
-  max-width: 46rem;
-  margin-bottom: 1.5rem;
-}
-
-.device-group-head h3 {
-  font-size: 1.7rem;
-  margin-bottom: 0.4rem;
-}
-
-.device-group-head p {
-  color: var(--text-body);
-  font-size: 1.1rem;
-  line-height: 1.6;
-}
-
 .device-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -1843,6 +1823,13 @@ fieldset.form-field legend {
 @media (min-width: 900px) {
   .device-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .device-grid--two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 56rem;
+    margin-left: auto;
+    margin-right: auto;
   }
 }
 
