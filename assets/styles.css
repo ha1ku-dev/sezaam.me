@@ -52,6 +52,10 @@
   --radius: 1rem;
   --radius-lg: 1.5rem;
 
+  --page-width: 82rem;
+  --page-pad: clamp(1.5rem, 2.5vw, 2.25rem);
+  --grid-gap: clamp(1.75rem, 2vw, 2.25rem);
+
   --hex-size: 700px;
 }
 
@@ -133,9 +137,9 @@ a:hover {
 }
 
 section {
-  max-width: 70rem;
+  max-width: var(--page-width);
   margin: 0 auto;
-  padding: 3.25rem 1.5rem;
+  padding: 4rem var(--page-pad);
 }
 
 /* Brand lockup */
@@ -144,10 +148,10 @@ section {
   z-index: 40;
   display: flex;
   align-items: center;
-  gap: 1.75rem;
-  max-width: 70rem;
+  gap: 2rem;
+  max-width: var(--page-width);
   margin: 0 auto;
-  padding: 1.6rem 1.5rem 0;
+  padding: 1.6rem var(--page-pad) 0;
 }
 
 .site-brand {
@@ -181,7 +185,7 @@ section {
   margin-left: auto;
   display: flex;
   align-items: center;
-  gap: 2rem;
+  gap: clamp(1.5rem, 2.8vw, 2.75rem);
 }
 
 .site-nav a {
@@ -284,10 +288,10 @@ body.nav-open {
 .hero {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-  gap: 3rem;
+  gap: clamp(3rem, 4.5vw, 4.5rem);
   align-items: center;
-  max-width: 70rem;
-  padding: 4rem 1.5rem 4.5rem;
+  max-width: var(--page-width);
+  padding: 4rem var(--page-pad) 4.5rem;
 }
 
 .hero-copy {
@@ -596,8 +600,8 @@ footer a:focus-visible,
 .how-row {
   display: flex;
   align-items: center;
-  gap: 2rem;
-  margin-bottom: 2rem;
+  gap: clamp(2.5rem, 3.5vw, 3.5rem);
+  margin-bottom: 2.75rem;
 }
 
 .how-row:last-child {
@@ -653,19 +657,19 @@ footer a:focus-visible,
 
 /* Product showcase — Carrd-style staggered tiles over a borderless panel */
 .showcase {
-  padding-top: 2rem;
-  padding-bottom: 2rem;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
 }
 
 #visibilite {
-  padding-top: 5rem;
+  padding-top: 6rem;
 }
 
 .showcase-row {
   display: grid;
   grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   align-items: center;
-  gap: 2.5rem;
+  gap: clamp(2.5rem, 4vw, 4rem);
 }
 
 .showcase-row--reverse {
@@ -904,7 +908,7 @@ footer a:focus-visible,
   display: grid;
   grid-template-columns: 1fr;
   grid-auto-rows: 1fr;
-  gap: 1.5rem;
+  gap: var(--grid-gap);
 }
 
 @media (min-width: 500px) {
@@ -997,7 +1001,7 @@ footer a:focus-visible,
 .pricing-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1.5rem;
+  gap: var(--grid-gap);
   margin-top: 0.75rem;
 }
 
@@ -1152,9 +1156,9 @@ footer a:focus-visible,
 }
 
 .cta .container {
-  max-width: 70rem;
+  max-width: var(--page-width);
   margin: 0 auto;
-  padding: 0 1.5rem;
+  padding: 0 var(--page-pad);
 }
 
 .cta h2 {
@@ -1602,7 +1606,7 @@ fieldset.form-field legend {
   flex-wrap: wrap;
   justify-content: center;
   align-items: center;
-  gap: 1.25rem 2.75rem;
+  gap: 1.25rem 3.5rem;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -1805,7 +1809,7 @@ fieldset.form-field legend {
 
 /* What you need (devices) */
 .device-group + .device-group {
-  margin-top: 3.5rem;
+  margin-top: 4.25rem;
 }
 
 .device-group-head {
@@ -1827,7 +1831,7 @@ fieldset.form-field legend {
 .device-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1.5rem;
+  gap: var(--grid-gap);
 }
 
 @media (min-width: 900px) {
@@ -2008,7 +2012,7 @@ fieldset.form-field legend {
 }
 
 .device-decision {
-  margin-top: 3.25rem;
+  margin-top: 4rem;
   padding: 1.75rem;
   background: var(--surface);
   border: 1px solid var(--border);
@@ -2224,6 +2228,7 @@ footer a {
   .how-row--reverse {
     flex-direction: column;
     align-items: stretch;
+    gap: 2rem;
   }
 
   .how-media {
