@@ -57,9 +57,9 @@
   --grid-gap: clamp(1.75rem, 2vw, 2.25rem);
 
   /* Type scale — h1 stays clearly above h2 at every breakpoint */
-  --size-h1: clamp(2.25rem, 5.8vw, 4.5rem);
-  --size-h2: clamp(1.9rem, 3.6vw, 2.9rem);
-  --size-h3: clamp(1.45rem, 2.2vw, 1.9rem);
+  --size-h1: clamp(2.5rem, 5.8vw, 4.75rem);
+  --size-h2: clamp(2.3rem, 4.6vw, 3.6rem);
+  --size-h3: clamp(1.9rem, 3.6vw, 2.9rem);
 
   /* Vertical rhythm */
   --space-section: clamp(3.5rem, 5vw, 4.5rem);
@@ -335,7 +335,7 @@ body.nav-open {
 }
 
 .hero .solution-text {
-  font-size: 1.6rem;
+  font-size: clamp(1.15rem, 2.5vw, 1.5rem);
   color: var(--text-body);
   max-width: 36rem;
   margin: 1.5rem 0 2.25rem;
@@ -709,7 +709,7 @@ footer a:focus-visible {
 
 .showcase-copy h2 {
   margin: 0;
-  font-size: var(--size-h2);
+  font-size: var(--size-h3);
   line-height: 1.15;
 }
 
@@ -1740,7 +1740,7 @@ footer a:focus-visible {
 .device-name {
   margin: 0;
   font-family: 'Inter', system-ui, sans-serif;
-  font-size: var(--size-h3);
+  font-size: clamp(1.45rem, 2.2vw, 1.9rem);
   font-weight: 600;
   letter-spacing: -0.01em;
   line-height: 1.2;
