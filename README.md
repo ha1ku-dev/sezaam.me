@@ -103,7 +103,9 @@ identification only. See the README in that source folder for per-brand attribut
 ### Matériel product photos
 
 Product photos in `assets/materiel/` come from the manufacturers' official product pages
-and press media. They are cropped, centred on white and converted to 800×600 WebP.
+and press media. They use the official transparent Shelly renders and high-resolution
+SwitchBot renders (matted at source resolution), cropped and exported as 800×600 RGBA
+WebP, then shown over a dark studio-grey tile in CSS.
 Trademarks belong to their respective owners and are used for nominative
 identification only.
 
@@ -115,5 +117,5 @@ identification only.
 | `switchbot-lock-ultra.webp` | SwitchBot Lock Ultra + Hub Mini Matter | <https://eu.switch-bot.com/products/switchbot-lock-ultra?variant=52004625842546> |
 | `switchbot-lock-pro-matter.webp` | SwitchBot Lock Pro Matter Enabled | <https://eu.switch-bot.com/products/switchbot-lock-pro-matter-enabled> |
 
-When replacing a photo, keep the 4:3 ratio (800×600), white background, and update
-the product link and alt text in `index.html` if the model changes.
+When replacing a photo, keep the 4:3 ratio (800×600) with a transparent background,
+and update the product link and alt text in `index.html` if the model changes.
