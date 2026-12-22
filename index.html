@@ -496,7 +496,7 @@
   <!-- What you need -->
   <section id="materiel" aria-labelledby="materiel-title">
     <h2 id="materiel-title">Matériel</h2>
-    <p class="section-sub">Choisissez le matériel qui correspond à vos besoins.</p>
+    <p class="section-sub">En câblé, associez un <strong>Shelly</strong> au <strong>SwitchBot Lock Pro</strong> ; sans câblage, le Bot a besoin d'un Hub, donc préférez le <strong>Lock Ultra</strong>, qui l'inclut.</p>
 
     <div class="device-group">
       <div class="device-grid">
@@ -591,7 +591,6 @@
             <ul class="device-facts">
               <li class="device-fact--important">Ouverture à distance via le Hub Mini Matter du Lock Ultra</li>
               <li>Batterie rechargeable intégrée : aucune pile à remplacer (recharge USB-C)</li>
-              <li>Plus cher qu'un Shelly</li>
             </ul>
             <a class="device-link" href="https://eu.switch-bot.com/products/switchbot-bot-rechargeable" target="_blank"
               rel="noopener noreferrer"
@@ -628,63 +627,38 @@
       </div>
     </div>
 
-    <div class="device-decision" aria-labelledby="materiel-choisir">
-      <h3 id="materiel-choisir">Quel ensemble choisir ?</h3>
-      <div class="device-decision-grid">
-        <div class="device-decision-item">
-          <h4>Un Shelly pour l'entrée</h4>
-          <p>Associez-le au <strong>SwitchBot Lock Pro Matter Enabled</strong> : son Wi-Fi intégré ne demande aucun
-            Hub.</p>
-        </div>
-        <div class="device-decision-item">
-          <h4>Un SwitchBot Bot pour l'entrée</h4>
-          <p>Associez-le au <strong>SwitchBot Lock Ultra + Hub Mini Matter</strong> : le hub inclus pilote aussi le
-            Bot, à condition que les deux appareils soient à portée Bluetooth du Hub (les murs réduisent la portée).</p>
-        </div>
-      </div>
-    </div>
-
-    <p class="guides-note">Toutes les installations ne sont pas compatibles : la marche à suivre dépend de votre
-      interphone, de votre portail ou de votre serrure. Pas sûr de ce qu'il vous faut ? On vous conseille le bon
-      matériel lors de l'inscription. Des guides d'installation détaillés arrivent bientôt sur notre blog.</p>
+    <p class="guides-note">Pas sûr de ce qu'il vous faut ? <a href="#inscription">Écrivez-nous</a>, on vous répond
+      personnellement.</p>
   </section>
 
   <!-- Pricing -->
-  <section class="pricing" id="tarifs">
-    <h2>Tarifs</h2>
+  <section class="pricing" id="tarifs" aria-labelledby="pricing-title">
+    <h2 id="pricing-title">Tarifs</h2>
 
-    <div class="pricing-grid">
-      <div class="price-card">
-        <h3>Mensuel</h3>
-        <div class="price-block">
-          <p class="price">5&nbsp;€</p>
-          <p class="price-unit">par logement · par mois</p>
+    <div class="pricing-card">
+      <div class="pricing-plan">
+        <div class="pricing-plan-head">
+          <h3 class="pricing-plan-label">Mensuel</h3>
         </div>
-        <!-- p class="price-sub">Seulement les mois où votre logement est utilisé</p -->
-        <ul class="price-features">
-          <li>Logement inoccupé ? 0 € ce mois-là</li>
-          <li>Tous vos appareils inclus</li>
-          <li>Résiliable à tout moment</li>
-        </ul>
-        <a class="btn-hero" href="#inscription" data-cta="pricing-monthly">S'inscrire</a>
+        <p class="pricing-price">5&nbsp;€</p>
+        <p class="pricing-unit">par logement · par mois</p>
+        <p class="pricing-desc">Payez uniquement les mois où vos portes sont ouvertes. Tous vos appareils inclus, sans
+          engagement.</p>
+        <a class="pricing-cta pricing-cta--outline" href="#inscription" data-cta="pricing-monthly"
+          aria-label="S'inscrire — formule mensuelle">S'inscrire</a>
       </div>
-      <div class="price-card price-card--featured">
-        <span class="price-badge">−17 %</span>
-        <h3>Annuel</h3>
-        <div class="price-block">
-          <p class="price">50&nbsp;€</p>
-          <p class="price-unit">par logement · par an</p>
+      <div class="pricing-plan pricing-plan--featured">
+        <div class="pricing-plan-head">
+          <h3 class="pricing-plan-label">Annuel</h3>
+          <span class="price-badge">−17&nbsp;%</span>
         </div>
-        <!-- p class="price-sub">Usage illimité toute l'année</p -->
-        <ul class="price-features">
-          <li>Ouvertures illimitées</li>
-          <li>Tous vos appareils inclus</li>
-          <li>Engagement 12 mois</li>
-        </ul>
-        <a class="btn-hero" href="#inscription" data-cta="pricing-annual">S'inscrire</a>
+        <p class="pricing-price">50&nbsp;€</p>
+        <p class="pricing-unit">par logement · par an</p>
+        <p class="pricing-desc">Ouvertures illimitées et tous vos appareils inclus, avec un engagement de 12 mois.</p>
+        <a class="pricing-cta pricing-cta--primary" href="#inscription" data-cta="pricing-annual"
+          aria-label="S'inscrire — formule annuelle">S'inscrire</a>
       </div>
     </div>
-
   </section>
 
   <!-- FAQ -->
@@ -716,15 +690,15 @@
 
     <details class="faq-item">
       <summary><span class="faq-question">Comment suis-je facturé ?</span></summary>
-      <p class="faq-answer">Mensuel : <strong>5 € par logement et par mois, uniquement les mois où le logement est utilisé</strong>
-        (une ouverture de porte ce mois-là). Si votre logement est vacant, vous ne payez rien. Vous pouvez aussi choisir
-        l'abonnement annuel : 50 € par logement et par an, usage illimité.</p>
+      <p class="faq-answer">Mensuel : <strong>5 € par logement et par mois, uniquement les mois où au moins une porte
+        est ouverte via sezaam</strong>. Aucune ouverture, aucun frais. Vous pouvez aussi choisir l'abonnement annuel :
+        50 € par logement et par an, ouvertures illimitées.</p>
     </details>
 
     <details class="faq-item">
-      <summary><span class="faq-question">Que se passe-t-il si mon logement est vacant plusieurs mois ?</span></summary>
-      <p class="faq-answer">Rien — aucun prélèvement. Avec la formule mensuelle, vous ne payez que les mois où une porte
-        est réellement ouverte. Un logement inoccupé ne vous coûte pas un centime.</p>
+      <summary><span class="faq-question">Que se passe-t-il si aucune porte n'est ouverte pendant plusieurs mois ?</span></summary>
+      <p class="faq-answer">Rien — aucun prélèvement. Avec la formule mensuelle, vous ne payez que les mois où au moins
+        une porte est ouverte. Aucune ouverture, aucun frais.</p>
     </details>
 
     <details class="faq-item">
@@ -788,7 +762,7 @@
   <!-- Early access CTA -->
   <section class="cta" id="inscription">
     <div class="container">
-      <h2>Rejoignez-nous</h2>
+      <h2>Besoin d'aide ?</h2>
 
       <form class="waitlist-form" id="waitlist-form">
         <div class="honeypot">
@@ -810,7 +784,7 @@
             </label>
             <label class="profile-option">
               <input type="radio" name="hostType" value="professionnel">
-              <span>Professionnel<small>agence, conciergerie…</small></span>
+              <span>Professionnel</span>
             </label>
           </div>
         </fieldset>
