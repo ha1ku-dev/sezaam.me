@@ -1483,6 +1483,12 @@ footer a:focus-visible {
   opacity: 0.72;
 }
 
+/* These two logos have a smaller optical height than the rest. */
+.compat-list li[data-brand="Shelly"] img,
+.compat-list li[data-brand="Lodgify"] img {
+  height: 1.3rem;
+}
+
 /* Brand-name tooltip on hover/focus */
 .compat-list li::after {
   content: attr(data-brand);
