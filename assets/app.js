@@ -386,3 +386,68 @@
         });
       }
     })();
+
+    // Device gallery dots (mobile) — jump-to-product indicator, no autoplay.
+    (function () {
+      var gallery = document.getElementById('device-gallery');
+      var dotsEl = document.getElementById('device-dots');
+      if (!gallery || !dotsEl) return;
+
+      var cards = gallery.querySelectorAll('.device-card');
+      var total = cards.length;
+      if (!total) return;
+
+      for (var i = 0; i < total; i++) {
+        var dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'device-dot' + (i === 0 ? ' active' : '');
+        dot.setAttribute('aria-label', 'Produit ' + (i + 1));
+        dot.setAttribute('data-index', i);
+        dotsEl.appendChild(dot);
+      }
+
+      var dots = dotsEl.querySelectorAll('.device-dot');
+
+      function updateDots(index) {
+        for (var j = 0; j < dots.length; j++) {
+          dots[j].classList.toggle('active', j === index);
+        }
+      }
+
+      function scrollToCard(card) {
+        var galleryRect = gallery.getBoundingClientRect();
+        var cardRect = card.getBoundingClientRect();
+        gallery.scrollTo({
+          left: gallery.scrollLeft + (cardRect.left - galleryRect.left),
+          behavior: 'smooth'
+        });
+      }
+
+      function nearestIndex() {
+        var rect = gallery.getBoundingClientRect();
+        var best = 0;
+        var bestDist = Infinity;
+        for (var j = 0; j < cards.length; j++) {
+          var r = cards[j].getBoundingClientRect();
+          var dist = Math.abs(r.left - rect.left);
+          if (dist < bestDist) {
+            bestDist = dist;
+            best = j;
+          }
+        }
+        return best;
+      }
+
+      dotsEl.addEventListener('click', function (e) {
+        var dot = e.target.closest('.device-dot');
+        if (!dot) return;
+        var index = parseInt(dot.getAttribute('data-index'), 10);
+        scrollToCard(cards[index]);
+        updateDots(index);
+      });
+
+      gallery.addEventListener('scroll', function () {
+        updateDots(nearestIndex());
+      });
+    })();
+
