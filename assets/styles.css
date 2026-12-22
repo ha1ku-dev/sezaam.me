@@ -58,7 +58,7 @@
 
   /* Type scale — h1 stays clearly above h2 at every breakpoint */
   --size-h1: clamp(2.5rem, 5.8vw, 4.75rem);
-  --size-h2: clamp(2.3rem, 4.6vw, 3.6rem);
+  --size-h2: clamp(2rem, 4.6vw, 3.6rem);
   --size-h3: clamp(1.9rem, 3.6vw, 2.9rem);
 
   /* Vertical rhythm */
@@ -916,6 +916,10 @@ footer a:focus-visible {
     width: 100%;
     max-width: 30rem;
     margin: 0 auto;
+  }
+
+  .showcase-copy h2 {
+    font-size: var(--size-h2);
   }
 }
 
@@ -1976,10 +1980,6 @@ footer a {
     padding: 2.75rem 1.5rem calc(var(--space-section) + 0.5rem);
   }
 
-  .hero-media {
-    order: -1;
-  }
-
   .hero-copy {
     text-align: center;
   }
@@ -2000,6 +2000,16 @@ footer a {
   .compat-list {
     justify-content: center;
   }
+
+  /* Keep clear H1 → H2 → H3 → body steps on small screens */
+  .feature-item h3 {
+    font-size: 1.5rem;
+  }
+
+  .feature-desc p,
+  .showcase-text {
+    font-size: 1.125rem;
+  }
 }
 
 @media (max-width: 600px) {
@@ -2014,6 +2024,12 @@ footer a {
     flex: 0 0 auto;
     width: 100%;
     aspect-ratio: 16 / 10;
+  }
+
+  .device-media {
+    aspect-ratio: auto;
+    height: clamp(150px, 42vw, 190px);
+    padding: 0.85rem;
   }
 }
 
