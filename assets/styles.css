@@ -1479,15 +1479,8 @@ footer a:focus-visible {
 .compat-list img {
   display: block;
   width: auto;
-  opacity: 0.72;
-}
-
-.compat-list .compat-mark {
-  height: 1.75rem;
-}
-
-.compat-list .compat-word {
   height: 1.15rem;
+  opacity: 0.72;
 }
 
 /* Brand-name tooltip on hover/focus */

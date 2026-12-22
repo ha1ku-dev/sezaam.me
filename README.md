@@ -84,11 +84,14 @@ README.md           # This file
 ### Integration logos
 
 `assets/integrations/` holds the brand marks shown under the hero (`Compatible avec`).
-The color SVGs are copied as-is (fills baked in, not recolored) from
-`sezaam-service/sezaam-opener-front/src/assets/integrations`. `mono/` holds white
-recolors for the dark landing background — fills replaced with white, then each
-mark/wordmark is recropped to its tight bounds so they size consistently (Lodgify
-is reduced to its symbol, tile dropped; Nuki drops its floating accent mark).
+The color SVGs are copied as-is (fills baked in, not recolored). SwitchBot, Nuki and
+Smoobu come from `sezaam-service/sezaam-opener-front/src/assets/integrations`; Shelly
+and Lodgify use the official full logos (symbol + wordmark) from their sites
+(<https://www.shelly.com/cdn/shop/files/logo.svg>,
+<https://cdn.prod.website-files.com/69a9aeb1758e9c9c6f328da3/69e631c1673b92ac54b3e17c_yellow-lodgify_full.svg>).
+`mono/` holds white recolors for the dark landing background — fills replaced with
+`#F5F5F5`, then each mark/wordmark is recropped to its tight bounds so they size
+consistently (Nuki drops its floating accent mark).
 Trademarks belong to their respective owners and are used for nominative
 identification only. See the README in that source folder for per-brand attribution.
 
