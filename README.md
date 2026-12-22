@@ -28,36 +28,27 @@ Point `sezaam.me` to GitHub Pages:
 - Add a `CNAME` record for `sezaam.me` → `k0dard.github.io`
 - Or use GitHub's IP addresses for apex domain (`A` records)
 
-## API endpoint
+## Checkout endpoint
 
-The form POSTs to `https://app.sezaam.me/api/waitlist` (cross-origin).
+There is no contact form; the "Besoin d'aide ?" section is a `mailto:hello@ha1ku.dev` link.
 
-Payload:
+The "S'abonner" buttons link (GET, 302 redirect) to Stripe Checkout through the backend:
 
-```json
-{
-  "email": "host@example.com",
-  "hostType": "particulier",
-  "propertyCount": 1
-}
+```
+https://app.sezaam.me/api/checkout?plan=monthly
+https://app.sezaam.me/api/checkout?plan=annual
 ```
 
-- `hostType`: `particulier` or `professionnel`. Defaults to `particulier` in the form.
-- `propertyCount`: integer from 1 to 100. The slider displays `100` as “99+”.
-- Only `email` is required from the user's perspective; `hostType` and `propertyCount` have defaults.
-
-The K3s endpoint needs CORS headers:
-```
-Access-Control-Allow-Origin: https://sezaam.me
-Access-Control-Allow-Methods: POST, OPTIONS
-Access-Control-Allow-Headers: Content-Type
-```
 
 ## Project structure
 
 ```
-index.html          # Landing page (external CSS + JS, no dependencies)
+index.html            # Landing page (external CSS + JS, no dependencies)
+confidentialite.html  # Privacy policy
+mentions-legales.html # Legal notice
+cgv.html              # Terms of sale
 assets/
+  og-image.png        # Social share preview (1200×630, referenced as og:image)
   opener-demo.mp4   # Opener installation demo video
   lockbox.jpg       # Lockbox photo (video poster)
   marseille.jpg     # News article image
@@ -81,6 +72,7 @@ README.md           # This file
 
 | File | Usage | Source |
 |---|---|---|
+| `og-image.png` | Social share preview (`og:image`, 1200×630) | Screenshot of the landing page hero |
 | `opener-demo.mp4` | Hero video (autoplay loop) | Converted from `1000005175.gif` |
 | `lockbox.jpg` | Video poster image | `1000005138.jpg` |
 | `marseille.jpg` | Press section | Notion export |

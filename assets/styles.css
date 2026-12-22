@@ -578,10 +578,8 @@ body.nav-open {
 .site-brand:focus-visible,
 .btn-small:focus-visible,
 .faq-item summary:focus-visible,
-.waitlist-form button:focus-visible,
 .reviews-dot:focus-visible,
-footer a:focus-visible,
-.privacy-note a:focus-visible {
+footer a:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
@@ -1152,7 +1150,7 @@ footer a:focus-visible,
   border: 1px solid transparent;
   border-radius: 999px;
   font-family: 'Inter', system-ui, sans-serif;
-  font-size: 1.4rem;
+  font-size: clamp(1.15rem, 3.2vw, 1.4rem);
   font-weight: 600;
   line-height: 1.2;
   text-align: center;
@@ -1195,6 +1193,41 @@ footer a:focus-visible,
   border-color: var(--accent);
   background: var(--accent-faint);
   color: var(--accent);
+}
+
+.pricing-secure {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  margin: 1.5rem auto 0;
+  font-size: 1rem;
+  color: var(--text-muted);
+}
+
+.pricing-secure svg {
+  flex: none;
+  width: 1.15rem;
+  height: 1.15rem;
+  stroke-width: 1.8;
+}
+
+.pricing-more {
+  margin: 0.75rem auto 0;
+  text-align: center;
+  font-size: 1rem;
+  color: var(--text-muted);
+}
+
+.pricing-more a {
+  color: var(--link);
+  text-decoration: underline;
+  border-radius: var(--radius-sm);
+}
+
+.pricing-more a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 .compare {
@@ -1241,317 +1274,53 @@ footer a:focus-visible,
 
 .cta h2 {
   color: var(--text);
+  margin-bottom: 1.25rem;
 }
 
 .cta p {
-  margin-bottom: 1.5rem;
-  font-size: 1.5rem;
+  max-width: 42rem;
+  margin: 0 auto;
+  font-size: 1.25rem;
 }
 
-.cta .highlight {
-  background: var(--accent);
-  color: var(--accent-ink);
-  padding: 0.15rem 0.4rem;
-  border-radius: 0.3rem;
-  font-weight: 600;
-  font-size: 1.65rem;
-}
-
-.cta .section-media {
-  margin: 0 auto 1.5rem;
-}
-
-/* Form */
-.waitlist-form {
-  display: flex;
-  flex-direction: column;
-  gap: 1.4rem;
-  max-width: 600px;
-  margin: var(--space-head-content) auto 0;
-  padding: 2rem;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  text-align: left;
-  scroll-margin-top: 1.5rem;
-}
-
-.form-field {
-  display: flex;
-  flex-direction: column;
-  gap: 0.55rem;
-  min-width: 0;
-}
-
-fieldset.form-field {
-  display: block;
-  border: 0;
-  margin: 0;
-  padding: 0;
-}
-
-.form-field > label,
-.form-field legend {
-  padding: 0;
-  font-size: 1.05rem;
-  font-weight: 600;
-  color: var(--text);
-}
-
-fieldset.form-field legend {
-  margin-bottom: 0.6rem;
-}
-
-.waitlist-form input[type="email"] {
-  flex: none;
-  width: 100%;
-  min-width: 0;
-  padding: 1.1rem 1.3rem;
-  font-family: 'Inter', system-ui, sans-serif;
-  font-size: 1.2rem;
-  border: 1px solid var(--border);
-  background: var(--input-bg);
-  color: var(--text);
-  outline: none;
-  border-radius: 0.85rem;
-}
-
-.waitlist-form input[type="email"]:focus {
-  border-color: var(--accent);
-}
-
-.waitlist-form input[type="email"]::placeholder {
-  color: var(--text-muted);
-}
-
-.profile-options {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.7rem;
-}
-
-.profile-option {
-  position: relative;
-  display: block;
-  cursor: pointer;
-}
-
-.profile-option input {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  opacity: 0;
-  pointer-events: none;
-}
-
-.profile-option span {
-  display: flex;
-  flex-direction: column;
+.cta-mail {
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 3.6rem;
-  padding: 0.75rem 0.85rem;
-  font-size: 1.05rem;
-  font-weight: 600;
-  line-height: 1.25;
-  text-align: center;
-  color: var(--text-body);
-  background: var(--input-bg);
-  border: 1px solid var(--border);
-  border-radius: 0.85rem;
-  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
-}
-
-.profile-option small {
-  font-size: 0.8rem;
-  font-weight: 400;
-  color: var(--text-muted);
-}
-
-.profile-option input:checked + span {
-  color: var(--text);
-  background: var(--accent-soft);
-  border-color: var(--accent);
-}
-
-.profile-option input:checked + span small {
-  color: var(--text-body);
-}
-
-.profile-option input:focus-visible + span {
-  outline: 2px solid var(--accent);
-  outline-offset: 2px;
-}
-
-.checkbox-option {
-  display: flex;
-  align-items: center;
-  gap: 0.85rem;
-  padding: 0.35rem 0;
-  cursor: pointer;
-}
-
-.checkbox-option input[type="checkbox"] {
-  flex: none;
-  appearance: none;
-  -webkit-appearance: none;
-  width: 1.4rem;
-  height: 1.4rem;
-  margin: 0;
-  background: var(--input-bg);
-  border: 1px solid var(--border);
-  border-radius: 0.35rem;
-  cursor: pointer;
-  transition: background-color 0.2s ease, border-color 0.2s ease;
-}
-
-.checkbox-option:hover input[type="checkbox"] {
-  border-color: var(--accent);
-}
-
-.checkbox-option input[type="checkbox"]:checked {
-  background-color: var(--accent);
-  border-color: var(--accent);
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%2306211B' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3.5 8.5 6.5 11.5 12.5 4.5'/%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: 0.85rem;
-}
-
-.checkbox-option span {
-  font-size: 1.05rem;
-  font-weight: 600;
-  line-height: 1.35;
-  color: var(--text-body);
-  transition: color 0.2s ease;
-}
-
-.checkbox-option:hover span,
-.checkbox-option input[type="checkbox"]:checked + span {
-  color: var(--text);
-}
-
-.checkbox-option input:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 3px;
-}
-
-.field-label-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-}
-
-.field-label-row output {
-  font-size: 1.05rem;
-  font-weight: 600;
-  color: var(--accent);
-  white-space: nowrap;
-}
-
-.waitlist-form input[type="range"] {
-  width: 100%;
-  margin: 0;
-  accent-color: var(--accent);
-  cursor: pointer;
-  border-radius: 999px;
-}
-
-.waitlist-form input[type="range"]:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 4px;
-}
-
-.range-scale {
-  display: flex;
-  justify-content: space-between;
-  font-size: 0.9rem;
-  color: var(--text-muted);
-}
-
-.cta .form-hint {
-  margin: 0;
-  font-size: 1.1rem;
-  line-height: 1.5;
-  color: var(--text-muted);
-}
-
-.waitlist-form button {
-  width: 100%;
-  padding: 1.15rem 1.5rem;
+  gap: 0.6rem;
+  margin-top: 2rem;
+  padding: 1.15rem clamp(1.5rem, 4vw, 2.4rem);
   font-family: 'Inter', system-ui, sans-serif;
-  font-size: 1.4rem;
+  font-size: 1.3rem;
   font-weight: 600;
   line-height: 1.2;
   background: var(--accent);
   color: var(--accent-ink);
-  border: 0;
-  cursor: pointer;
-  white-space: nowrap;
   border-radius: 999px;
   transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
-.waitlist-form button:hover {
+.cta-mail:hover {
   background: var(--accent-hover);
+  color: var(--accent-ink);
+  text-decoration: none;
   transform: scale(1.03);
 }
 
-.waitlist-form button:active:not(:disabled) {
+.cta-mail:active {
   transform: scale(0.98);
 }
 
-.waitlist-form button:disabled {
-  opacity: 0.6;
-  cursor: not-allowed;
+.cta-mail:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
 }
 
-.waitlist-form .form-message.success {
-  margin: 0;
-  text-align: center;
-}
-
-.honeypot {
-  position: absolute;
-  left: -9999px;
-  opacity: 0;
-  height: 0;
-  width: 0;
-  overflow: hidden;
-}
-
-.form-message {
-  margin-top: 0.85rem;
-  font-family: 'Inter', system-ui, sans-serif;
-  font-size: 1.1rem;
-}
-
-.form-message:empty {
-  display: none;
-}
-
-.form-message.success {
-  color: var(--success);
-  font-weight: 600;
-}
-
-.form-message.error {
-  color: var(--error);
-}
-
-.privacy-note {
-  max-width: 600px;
-  margin: 0.85rem auto 0;
-  text-align: left;
-  font-size: 1rem !important;
-  color: var(--text-muted);
-}
-
-.privacy-note a {
-  color: var(--text-muted);
-  text-decoration: underline;
-  border-radius: var(--radius-sm);
+.cta-mail svg {
+  flex: none;
+  width: 1.35rem;
+  height: 1.35rem;
+  stroke-width: 1.8;
 }
 
 /* FAQ */
@@ -2041,6 +1810,60 @@ footer a {
   border-radius: var(--radius-sm);
 }
 
+/* Legal pages (confidentialité, mentions légales, CGV) */
+.legal {
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: var(--space-section) var(--page-pad) 0;
+}
+
+.legal section {
+  max-width: none;
+  margin: 2.5rem 0 0;
+  padding: 0;
+}
+
+.legal h1 {
+  font-size: var(--size-h2);
+  margin-bottom: 1rem;
+}
+
+.legal h2 {
+  margin: 0 0 0.9rem;
+  font-size: 1.5rem;
+  text-align: left;
+}
+
+.legal p {
+  margin-bottom: 0.9rem;
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: var(--text-body);
+}
+
+.legal p:last-child {
+  margin-bottom: 0;
+}
+
+.legal ul {
+  margin: 0 0 0.9rem;
+  padding-left: 1.3rem;
+}
+
+.legal li {
+  margin-bottom: 0.35rem;
+  line-height: 1.7;
+}
+
+.legal a {
+  text-decoration: underline;
+}
+
+.legal .legal-lead {
+  font-size: 1.2rem;
+  color: var(--text-body);
+}
+
 /* Mobile adjustments */
 @keyframes nav-in {
   from {
@@ -2203,10 +2026,6 @@ footer a {
     gap: 0.95rem;
   }
 
-  .waitlist-form {
-    padding: 1.4rem;
-  }
-
   .carousel-wrapper {
     display: none;
   }
@@ -2217,10 +2036,6 @@ footer a {
 }
 
 @media (max-width: 360px) {
-  .profile-options {
-    grid-template-columns: 1fr;
-  }
-
   .hero {
     padding-left: 1.25rem;
     padding-right: 1.25rem;
