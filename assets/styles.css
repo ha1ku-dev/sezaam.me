@@ -815,7 +815,8 @@ footer a:focus-visible {
 .key-item-icon {
   flex: 0 0 5rem;
   width: 5rem;
-  height: 5rem;
+  min-height: 5rem;
+  align-self: stretch;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -888,7 +889,7 @@ footer a:focus-visible {
 .activity-item-icon {
   flex: 0 0 5rem;
   width: 5rem;
-  height: 5rem;
+  min-height: 5rem;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -943,7 +944,7 @@ footer a:focus-visible {
   .activity-item-icon {
     flex-basis: 4rem;
     width: 4rem;
-    height: 4rem;
+    min-height: 4rem;
   }
 
   .key-item-icon svg,
