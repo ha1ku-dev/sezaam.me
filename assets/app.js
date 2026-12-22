@@ -215,9 +215,9 @@
 
     (function() {
       var phrases = [
-        'récupéré les clés ?',
-        'brouillé le code ?',
-        'remis les clés ?'
+        'récupéré les clés\u00a0?',
+        'brouillé le code\u00a0?',
+        'remis les clés\u00a0?'
       ];
 
       var el = document.getElementById('painpoint-display');
